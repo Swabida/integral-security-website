@@ -1,0 +1,11 @@
+---
+Name: app-theme
+---
+SilverStripe\View\SSViewer:
+  themes:
+    - 'integral-security'
+    - '$default'
+  rewrite_hash_links: false
+
+SilverStripe\Core\Manifest\ModuleManifest:
+  project: app
