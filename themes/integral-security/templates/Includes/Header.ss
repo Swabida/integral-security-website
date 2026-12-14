@@ -40,8 +40,19 @@
         <div class="collapse navbar-collapse" id="navbarCollapse">
             <div class="navbar-nav ms-auto py-0">
                 <a href="/" class="nav-item nav-link">Home</a>
-                <a href="/about-us" class="nav-item nav-link">About Us</a>
-                <a href="/services" class="nav-item nav-link">Services</a>
+            <a href="/about-us" class="nav-item nav-link">About Us</a>
+            <a href="/services" class="nav-item nav-link">Services</a>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                    <div class="dropdown-menu m-0">
+                            <a href="/services/architecture-advisory" class="dropdown-item">Architecture Advisory</a>
+                            <a href="/services/cloud-and-devsecops" class="dropdown-item">Cloud and DevSecOps</a>
+                            <a href="/services/governance-risk-and-compliance" class="dropdown-item">Governance, Risk & Compliance</a>
+                            <a href="/services/secure-development-lifecycle" class="dropdown-item">Secure Development lifecycle</a>
+                            <a href="/services/secure-monitoring" class="dropdown-item">Secure Monitoring</a>
+                        <a href="/services/security-training-and-awareness" class="dropdown-item">Security Training and Awareness</a>
+                    </div>
+                </div>
                 <a href="/contact-us" class="nav-item nav-link">Contact Us</a>
             </div>
         </div>

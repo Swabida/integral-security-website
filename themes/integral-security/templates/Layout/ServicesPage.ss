@@ -1,9 +1,9 @@
 <!-- Header Start -->
 <div class="container-fluid bg-breadcrumb">
     <div class="container text-center py-5" style="max-width: 900px;">
-        <h3 class="text-white display-3 mb-4 wow fadeInDown" data-wow-delay="0.1s">$BreadcrumbTitle</h3>
+        <h3 class="text-white display-3 mb-4 wow fadeInDown" data-wow-delay="0.1s">$HeaderTitle</h3>
         <ol class="breadcrumb justify-content-center mb-0 wow fadeInDown" data-wow-delay="0.3s">
-            <li class="breadcrumb-item"><a href="/home">$HeaderHomeLabel</a></li>
+            <li class="breadcrumb-item"><a href="/">$HeaderHome</a></li>
             <li class="breadcrumb-item active text-primary">$HeaderTitle</li>
         </ol>
     </div>
@@ -32,7 +32,7 @@
                                 <div class="service-content-inner">
                                     <h5 class="mb-4">$Title</h5>
                                     <p class="mb-4">$Description</p>
-                                    <a href="<% if $Link %>$Link<% else %>/services<% end_if %>" class="btn btn-primary rounded-pill text-white py-2 px-4 mb-2">Read More</a>
+                                    <a href="<% if $Link %>$Link<% else %>/services<% end_if %>" class="btn btn-primary rounded-pill text-blacks py-2 px-4 mb-2">Read More</a>
                                 </div>
                             </div>
                         </div>
@@ -47,24 +47,26 @@
     </div>
 </div>
 <!-- Services End -->
+
 <!-- Testimonial Start -->
-<div class="container-fluid testimonial w-100 py-5">
+<div class="container-fluid testimonial w-100 py-5 wow zoomInDown" data-wow-delay="0.1s">
     <div class="container py-5">
         <div class="section-title mb-5">
             <div class="sub-style">
-                <h4 class="sub-title text-white px-3 mb-0">$TestimonialSubtitle</h4>
+                <h4 class="sub-title px-3 mb-0">$TestimonialTitle</h4>
             </div>
+            <h1 class="display-5 mb-4">$TestimonialSubtitle</h1>
         </div>
-        <div class="testimonial-carousel">
+        <div class="testimonial-carousel owl-carousel">
             <% if $HomeTestimonials %>
                 <% loop $HomeTestimonials %>
                     <div class="testimonial-item">
                         <div class="testimonial-inner p-5">
                             <div class="text-center">
-                                <p class="text-white fs-7">$Quote</p>
+                                <p class="text-black fs-7 p-3 pt-3">$Quote</p>
                                 <h5 class="mb-2">$ClientName</h5>
                                 <h5 class="mb-2">$Role</h5>
-                                <p class="mb-2 text-white-50">$Company</p>
+                                <p class="mb-2 text-black-50">$Company</p>
                                 <div class="d-flex justify-content-center">
                                     <i class="fas fa-star text-secondary"></i>
                                     <i class="fas fa-star text-secondary"></i>
@@ -76,12 +78,11 @@
                         </div>
                     </div>
                 <% end_loop %>
-            <% else %>
-                <div class="text-center text-white-50">
-                    <p>No testimonials yet. Add one in the CMS.</p>
-                </div>
             <% end_if %>
         </div>
     </div>
 </div>
 <!-- Testimonial End -->
+
+<!-- Back to Top -->
+<a href="#" class="btn btn-primary btn-lg-square back-to-top"><i class="fa fa-arrow-up"></i></a>

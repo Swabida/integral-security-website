@@ -15,6 +15,7 @@ class ServicesPage extends Page
         'HeaderHome'      => 'Varchar(50)',
         'ServicesSubtitle'    => 'Varchar(100)',
         'ServicesHeading'     => 'Varchar(255)',
+        'TestimonialTitle'    => 'Varchar(100)',
         'TestimonialSubtitle' => 'Varchar(100)',
     ];
 
@@ -55,8 +56,10 @@ class ServicesPage extends Page
 
         // Testimonials — add/remove testimonials in CMS
         $fields->addFieldsToTab('Root.Testimonials', [
-            TextField::create('TestimonialSubtitle', 'Small Label')
+            TextField::create('TestimonialTitle', 'Title Label')
                 ->setValue('Testimonial'),
+            TextField::create('TestimonialSubtitle', 'Subtitle Label')
+                ->setValue('What Our Client Say'),
         ]);
 
         $fields->addFieldToTab('Root.Testimonials',

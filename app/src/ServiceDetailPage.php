@@ -10,6 +10,7 @@ class ServiceDetailPage extends Page
     private static $table_name = 'ServiceDetailPage';
 
     private static $db = [
+        'Heading' => 'Varchar(255)',
         'ShortDescription' => 'Text',
     ];
 
@@ -25,6 +26,9 @@ class ServiceDetailPage extends Page
         $fields->addFieldsToTab('Root.SubServices', [
 
             // 1. Short Description
+            TextareaField::create('Heading', 'Heading')
+                ->setDescription('The main heading for the service detail page.'),
+
             TextareaField::create('ShortDescription', 'Short Description')
                 ->setRows(3)
                 ->setDescription('Shown on the Services page card and in the heading.'),

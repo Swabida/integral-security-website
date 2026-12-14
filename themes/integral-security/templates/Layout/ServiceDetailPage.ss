@@ -1,8 +1,9 @@
 <!-- Feature Boxes Start -->
-<div class="container-fluid feature py-5">
+<div class="container-fluid feature py-5 wow fadeInUp" data-wow-delay="0.1s">
     <div class="container py-5">
-        <div class="p-4 mb-5 pt-0 text-center">
-          <h3 class="text-bs-primary mb-0">$ShortDescription</h3>
+        <h1 class="display-3 mb-4 text-center">$Heading</h1>
+        <div class="p-4 pt-1 text-center">
+          <h4 class="mb-4">$ShortDescription</h4>
         </div>
         <div class="row g-4 justify-content-center">
             <% if $FeatureBoxes %>
@@ -38,3 +39,6 @@
     </div>
 </div>
 <!-- Feature Boxes End -->
+
+<!-- Back to Top -->
+<a href="#" class="btn btn-primary btn-lg-square back-to-top"><i class="fa fa-arrow-up"></i></a>

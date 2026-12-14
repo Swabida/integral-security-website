@@ -152,23 +152,23 @@
 
 <!-- Testimonial Start -->
 <div class="container-fluid testimonial w-100 py-5 wow zoomInDown" data-wow-delay="0.1s">
-    <div class="container py-5">
-        <div class="section-title mb-5">
+    <div class="container py-3">
+        <div class="section-title mb-4">
             <div class="sub-style">
-                <h4 class="sub-title text-black px-3 mb-0">$TestimonialTitle</h4>
+                <h4 class="sub-title px-3 mb-0">$TestimonialTitle</h4>
             </div>
-            <h1 class="display-5 mb-4">$TestimonialSubtitle</h1>
+            <h1 class="display-5 mb-0">$TestimonialSubtitle</h1>
         </div>
         <div class="testimonial-carousel owl-carousel">
             <% if $HomeTestimonials %>
                 <% loop $HomeTestimonials %>
                     <div class="testimonial-item">
-                        <div class="testimonial-inner p-5">
+                        <div class="testimonial-inner">
                             <div class="text-center">
-                                <p class="text-black fs-7 p-3 pt-3">$Quote</p>
-                                <h5 class="mb-2">$ClientName</h5>
+                                <p class="fs-7 mb-1">$Quote</p>
+                                <h5 class="mb-1">$ClientName</h5>
                                 <h5 class="mb-2">$Role</h5>
-                                <p class="mb-2 text-white-50">$Company</p>
+                                <p class="mb-2 text-black-50">$Company</p>
                                 <div class="d-flex justify-content-center">
                                     <i class="fas fa-star text-secondary"></i>
                                     <i class="fas fa-star text-secondary"></i>
@@ -186,3 +186,5 @@
 </div>
 <!-- Testimonial End -->
 
+<!-- Back to Top -->
+<a href="#" class="btn btn-primary btn-lg-square back-to-top"><i class="fa fa-arrow-up"></i></a>

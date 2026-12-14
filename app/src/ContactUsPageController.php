@@ -8,6 +8,7 @@ use SilverStripe\Forms\EmailField;
 use SilverStripe\Forms\TextareaField;
 use SilverStripe\Forms\RequiredFields;
 use SilverStripe\Control\Email\Email;
+use SilverStripe\Forms\Validation\RequiredFieldsValidator;
 
 class ContactUsPageController extends PageController
 {
@@ -28,7 +29,7 @@ class ContactUsPageController extends PageController
             FormAction::create('submit', 'Send Message')->addExtraClass('btn btn-light text-primary w-100 py-3')
         );
 
-        $required = RequiredFields::create(['Name', 'Email', 'Message']);
+        $required = RequiredFieldsValidator::create(['Name', 'Email', 'Message']);
 
         return Form::create($this, 'ContactForm', $fields, $actions, $required);
     }

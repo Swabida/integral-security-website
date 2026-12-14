@@ -74,8 +74,8 @@ class HomePage extends Page
         ]);
 
         $fields->addFieldsToTab('Root.Testimonial', [
-            TextField::create('TestimonialTitle', 'Small Label')->setValue('Testimonial'),
-            TextField::create('TestimonialSubtitle', 'Small Label')->setValue('WHAT OUR CLIENT SAY'),
+            TextField::create('TestimonialTitle', 'Title Label')->setValue('Testimonial'),
+            TextField::create('TestimonialSubtitle', 'Subtitle Label')->setValue('WHAT OUR CLIENT SAY'),
             GridField::create(
                 'HomeTestimonials', 'Testimonials (click Add Testimonial to add a new one)',
                 $this->HomeTestimonials(),

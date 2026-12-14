@@ -15,7 +15,7 @@
 
                 <div class="mt-5">
                     <div class="text-center mb-4">
-                        <h2 class="orange">$ValuesHeading</h2>
+                        <h1 class="orange">$ValuesHeading</h1>
                     </div>
                     <div class="row g-4 justify-content-center">
                         <% if $HomeValues %>
@@ -49,7 +49,7 @@
             <% if $TeamMembers %>
                 <% loop $TeamMembers %>
                     <div class="col-12 col-md-8 col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
-                        <div class="team-card box h-100 text-center p-4 bg-white rounded">
+                        <div class="team-card box h-80 text-center p-4 bg-white rounded">
                             <% if $Photo %>
                                 <img src="$Photo.Fill(300,300).URL" alt="$Name" class="team-img rounded-circle mb-3">
                             <% end_if %>
@@ -65,3 +65,6 @@
     </div>
 </div>
 <!-- Team End -->
+
+<!-- Back to Top -->
+<a href="#" class="btn btn-primary btn-lg-square back-to-top"><i class="fa fa-arrow-up"></i></a>

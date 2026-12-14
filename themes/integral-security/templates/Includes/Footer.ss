@@ -7,10 +7,10 @@
                     <h4 class="text-white mb-4"><i class="fas fa-star-of-life me-3"></i>Integral Security</h4>
                     <div class="d-flex align-items-center">
                         <i class="fas fa-share fa-2x text-white me-2"></i>
-                        <a class="btn-square btn btn-primary text-white rounded-circle mx-1" href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a class="btn-square btn btn-primary text-white rounded-circle mx-1" href="#"><i class="fab fa-twitter"></i></a>
-                        <a class="btn-square btn btn-primary text-white rounded-circle mx-1" href="#"><i class="fab fa-instagram"></i></a>
-                        <a class="btn-square btn btn-primary text-white rounded-circle mx-1" href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a class="btn-square btn btn-orange text-white rounded-circle mx-1" href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn-square btn btn-orange text-white rounded-circle mx-1" href="#"><i class="fab fa-twitter"></i></a>
+                        <a class="btn-square btn btn-orange text-white rounded-circle mx-1" href="#"><i class="fab fa-instagram"></i></a>
+                        <a class="btn-square btn btn-orange text-white rounded-circle mx-1" href="#"><i class="fab fa-linkedin-in"></i></a>
                     </div>
                 </div>
             </div>
@@ -29,10 +29,10 @@
                     <a href="/services/"><i class="fas fa-angle-right me-2"></i> All Services</a>
                     <a href="/services/architecture-advisory"><i class="fas fa-angle-right me-2"></i>Architecture Advisory</a>
                     <a href="/services/cloud-and-devsecops"><i class="fas fa-angle-right me-2"></i> Cloud and DevSecOps</a>
-                    <a href="/services/governance-risk-compliance"><i class="fas fa-angle-right me-2"></i> Governance, Risk & Compliance</a>
+                    <a href="/services/governance-risk-and-compliance"><i class="fas fa-angle-right me-2"></i> Governance, Risk & Compliance</a>
                     <a href="/services/secure-development-lifecycle"><i class="fas fa-angle-right me-2"></i> Secure Development  lifecycle</a>
                     <a href="/services/secure-monitoring"><i class="fas fa-angle-right me-2"></i> Secure Monitoring</a>
-                    <a href="/services/secure-training-awareness"><i class="fas fa-angle-right me-2"></i> Secure Training and Awareness</a>
+                    <a href="/services/security-training-and-awareness"><i class="fas fa-angle-right me-2"></i> Security Training and Awareness</a>
                 </div>
             </div>
             <div class="col-md-6 col-lg-6 col-xl-3">

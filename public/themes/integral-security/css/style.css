@@ -1,6 +1,6 @@
 :root {
   --bs-primary: #f16a1c;
-  --bs-primary-rgb: 241, 106, 28;
+  --bs-primary-rgb: 239,162,134;
 }
 .btn-primary {
   --bs-btn-bg: #f16a1c;
@@ -353,12 +353,6 @@
     display: block !important;
 }
 
-/* Optional: Fixes potential flickering in Chrome */
-.owl-item {
-    -webkit-backface-visibility: hidden;
-    -webkit-transform: translateZ(0) scale(1.0, 1.0);
-}
-
 /* Force owl-carousel full width */
 .header-carousel .owl-stage-outer {
     width: 100% !important;
@@ -506,7 +500,7 @@
 
 /*** Single Page Hero Header Start ***/
 .bg-breadcrumb {
-    background: url(../images/integral-security-background1.jpg), red;
+    background: url(../images/integral-security-background2.jpg);
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -550,7 +544,7 @@
 
 .service .service-item:hover .service-icon::before {
     height: 100%;
-    background: rgba(230, 151, 82, 0.3);
+    background: rgba(201, 116, 26, 0.3);
 }
 
 .service .service-item .service-icon:hover svg {
@@ -609,7 +603,7 @@
     z-index: 9;
 }
 .service .service-item:hover .service-content .service-content-inner h5 {
-    color: var(--bs-secondary);
+    color: rgb(11, 11, 10);
 }
 
 /*** Service End ***/
@@ -622,20 +616,20 @@
     border-radius: 10px;
 }
 .about .display-7 {
-    color: #000000;
+    color: #353232;
     font-size: clamp(1.5rem, 2.5vw, 2.25rem);
-    font-weight: 800;
+    font-weight: 500;
     line-height: 1.35;
     letter-spacing: -0.05em;
     margin-bottom: 1.75rem;
 }
 .section-title p {
-    color:#000000;
+    color:#303030;
 }
 
 .about .box {
     background: #fff;
-    border: 1px solid #e9ecef;
+    border: 1px solid #e28b09;
     border-radius: 8px;
     padding: 2rem 1.5rem;
     text-align: center;
@@ -645,9 +639,9 @@
 }
 
 .about .box:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.08);
-    border-color: #ed6c0aab;
+    transform: translateY(-10px);
+    box-shadow: 0 18px 40px rgba(225, 110, 9, 0.25);
+
 }
 
 .about .box h2 {
@@ -703,16 +697,26 @@
     border: 1px solid var(--bs-primary) !important;
 }
 .team .team-card {
-    background-color: #eb6c30;
-    border: 1px solid #fff6e9;
-    border-radius: 12px;
+    background-color: #c2874c;
+    border: 1px solid #fd9825;
+    border-radius: 20px;
     transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
 }
+.team-card {
+  min-width: 400px;
+
+}
+.team-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
 
 .team .team-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 16px 32px rgba(24, 35, 61, 0.1);
+    transform: translateY(-10px);
     border-color: #f55e069a;
+    box-shadow: 0 18px 40px rgba(225, 110, 9, 0.25);
 }
 
 /* Photo — circular, centered, soft ring */
@@ -750,185 +754,26 @@
     line-height: 1.7;
     text-align: left;
 }
-/*** Team End ***/
+
+/** Team End ***/
 
 
-/*** testimonial Start */
-/* === FIX TESTIMONIAL CAROUSEL === */
-
-/* 1. Hide the overflow so you don't see the other slides */
-.testimonial-carousel .owl-stage-outer {
-    overflow: hidden !important;
-    width: 100% !important;
-}
-
-/* 2. Force the stage to be a flexbox row */
-.testimonial-carousel .owl-stage {
-    display: flex !important;
-}
-
-/* 3. Force EACH testimonial slide to be exactly 100% width */
-.testimonial-carousel .owl-item {
-    width: 100% !important;
-    flex-shrink: 0 !important;
-}
-
-/* 4. Center the text nicely inside the slide */
-.testimonial-carousel .testimonial-item {
-    width: 100% !important;
-    padding: 0 15px; /* Gives the text some breathing room on the sides */
-}
-
-.testimonial-carousel .testimonial-inner {
-    width: 100% !important;
-    max-width: 700px; /* Keeps the text from stretching too wide */
-    margin: 0 auto;
-}
-
+/*** Testimonial Start ***/
 
 .testimonial {
-    background:rgba(255, 250, 244, 0.9);
+    background: rgba(250, 238, 225, 0.9);
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
-    background-attachment: fixed;
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
 }
 
-.testimonial .testimonial-item  {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    border-radius: 10px;
-    background: transparent;
-
-}
-
-.testimonial .testimonial-carousel.owl-carousel {
-    position: relative;
-}
-
-.testimonial .testimonial-carousel .owl-nav .owl-prev {
-    position: absolute;
-    top: 50%;
-    left: -20px;
-    transform: translateY(-50%);
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 20px;
-    background: var(--bs-light);
-    color: var(--bs-primary);
-    transition: 0.5s;
-}
-
-.testimonial .testimonial-carousel .owl-nav .owl-next {
-    position: absolute;
-    top: 50%;
-    right: -20px;
-    transform: translateY(-50%);
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 20px;
-    background: var(--bs-light);
-    color: var(--bs-primary);
-    transition: 0.5s;
-}
-
-
-.testimonial .testimonial-carousel .owl-nav .owl-prev:hover,
-.testimonial .testimonial-carousel .owl-nav .owl-next:hover {
-    box-shadow: inset 100px 0 0 0 var(--bs-primary) !important;
-    color: var(--bs-white) !important;
-}
-
-
-@media (max-width: 900px) {
-    .testimonial .testimonial-carousel .owl-nav .owl-prev {
-        margin-top: -190px;
-        margin-left: 40px;
-    }
-
-    .testimonial .testimonial-carousel .owl-nav .owl-next {
-        margin-top: -190px;
-        margin-right: 40px;
-    }
-
-}
-
-.testimonial-carousel .owl-dots {
-    display: flex;
-    justify-content: center;
-    margin-top: 20px;
-}
-
-
-.testimonial-carousel .owl-dots .owl-dot.active {
-    width: 20px;
-    height: 20px;
-    background: var(--bs-secondary) !important;
-}
-/* Center the dot perfectly and make the active one solid */
-.testimonial-carousel .owl-dots .owl-dot {
-    width: 20px;
-    height: 20px;
-    border-radius: 50%;
-    margin-right: 15px;
-    border: 1px solid var(--bs-white);
-    background: transparent;
-    transition: 0.5s;
-}
-
-.testimonial-carousel .owl-dots .owl-dot span {
-    position: relative;
-    margin-top: 50%;
-    margin-left: 50%;
-    transform: translate(-50%, -50%);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-
-.testimonial-carousel .owl-dots .owl-dot span::after {
-    content: "";
-    position: absolute;
-    top: 50%;
-    right: 1px;
-    transform: translateY(-50%);
-    width: 8px;
-    height: 8px;
-    border-radius: 8px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    background: var(--bs-white);
-}
-
-.testimonial .testimonial-carousel .testimonial-item .testimonial-inner p.fs-7 {
-    transition: 0.5s;
-}
-
-@media (min-width: 900px) {
-    .testimonial .testimonial-carousel .testimonial-item .testimonial-inner p.fs-7 {
-        font-size: 20px;
-    }
-}
-
-
-/* Testimonial Section Title Start */
+/* Tighten the heading space */
 .testimonial .section-title {
     max-width: 900px;
     text-align: center;
-    margin: 0 auto;
+    margin: 0 auto 1.5rem auto !important; /* Reduced from mb-5 */
 }
 
 .testimonial .section-title .sub-style {
@@ -938,6 +783,14 @@
     color: var(--bs-primary);
 }
 
+
+
+.testimonial .section-title .sub-title {
+    position: relative;
+    display: inline-block;
+    text-transform: uppercase;
+    color: var(--bs-primary);
+}
 .testimonial .section-title .sub-style::before {
     content: "";
     width: 100px;
@@ -947,7 +800,7 @@
     transform: translateY(-50%);
     margin-top: 8px;
     margin-left: -100px;
-    border: 1px solid var(--bs-white) !important;
+    border: 1px solid var(--bs-primary) !important;
 }
 
 .testimonial .section-title .sub-style::after {
@@ -957,22 +810,180 @@
     top: 50%;
     left: 0;
     transform: translateY(-50%);
-    margin-bottom: 5px;
+    margin-bottom: 8px;
     margin-left: -50px;
-    border: 1px solid var(--bs-white) !important;
+    border: 1px solid var(--bs-primary) !important;
+}
+.testimonial .section-title .sub-title::before {
+    content: "";
+    width: 100px;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    margin-top: 8px;
+    margin-right: -100px;
+    border: 1px solid var(--bs-primary) !important;
 }
 
-.testimonial .section-title .sub-title {
+.testimonial .section-title .sub-title::after {
+    content: "";
+    width: 50px;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    margin-bottom: 8px;
+    margin-right: -50px;
+    border: 1px solid var(--bs-primary) !important;
+}
+/*
+/* === THE CAROUSEL FIX (SLIDING) === */
+.testimonial-carousel {
     position: relative;
-    display: inline-block;
-    text-transform: uppercase;
-    color: var(--bs-primary);
+    padding: 0 15px;
 }
 
+.testimonial-carousel .owl-stage-outer {
+    overflow: hidden !important;
+    width: 100% !important;
+}
+
+.testimonial-carousel .owl-stage {
+    display: flex !important;
+}
+
+.testimonial-carousel .owl-item {
+    width: 100% !important;
+    flex-shrink: 0 !important;
+}
+
+/* === PROFESSIONAL CARD DESIGN === */
+.testimonial-carousel .testimonial-item {
+    width: 100% !important;
+    padding: 0 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.testimonial-carousel .testimonial-inner {
+    width: 100% !important;
+    max-width: 730px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.85); 
+    border-radius: 15px;
+    padding: 2rem 2rem !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border: 2px solid rgba(198, 114, 4, 0.1);
+}
+
+/* Tighten the text inside the card */
+.testimonial-inner p.fs-7 {
+    font-size: 1.15rem !important;
+    line-height: 1.6 !important;
+    color: #333 !important;
+    margin-bottom: 1.2rem !important;
+    font-style: italic;
+    position: relative;
+}
+
+/* Remove the extra padding on the quote paragraph */
+.testimonial-inner p.text-black.fs-7 {
+    padding: 0 !important;
+}
+
+.testimonial-inner h5 {
+    font-weight: 700;
+    color: #202135;
+    margin-bottom: 0.2rem !important;
+}
+
+.testimonial-inner h6, 
+.testimonial-inner p.text-black-50 {
+    color: #f16a1c !important; /* Use your primary orange for the role */
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Stars styling */
+.testimonial-inner .fa-star {
+    font-size: 1.2rem;
+    margin: 0 2px;
+    color: #f16a1c !important; /* Orange stars */
+}
+
+/* === NAVIGATION ARROWS === */
+.testimonial .testimonial-carousel .owl-nav .owl-prev,
+.testimonial .testimonial-carousel .owl-nav .owl-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    background: var(--bs-white);
+    color: var(--bs-primary);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    z-index: 10;
+}
+
+.testimonial .testimonial-carousel .owl-nav .owl-prev { left: -10px; }
+.testimonial .testimonial-carousel .owl-nav .owl-next { right: -10px; }
+
+.testimonial .testimonial-carousel .owl-nav .owl-prev:hover,
+.testimonial .testimonial-carousel .owl-nav .owl-next:hover {
+    background: var(--bs-primary);
+    color: var(--bs-white);
+}
+
+/* === DOTS === */
+.testimonial-carousel .owl-dots {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px !important;
+}
+
+.testimonial-carousel .owl-dots .owl-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin: 0 6px;
+    border: 0;
+    background: #ddd;
+    transition: 0.3s;
+}
+
+.testimonial-carousel .owl-dots .owl-dot.active {
+    background: #f16a1c !important;
+    transform: scale(1.2);
+}
+
+/* Remove the old span pseudo-element dots */
+.testimonial-carousel .owl-dots .owl-dot span {
+    display: none;
+}
 
 /*** Testimonial End ***/
 
 /*** Feature Start ***/
+.container h4{
+    margin-top: 0px;
+    margin-bottom: 0.5rem;
+    font-family:"Open Sans", sans-serif;
+    font-size: 1.5rem;
+    line-height: 1.2;
+    font-weight: 400;
+    
+
+}    
 .feature .feature-item {
     position: relative;
     display: flex;
@@ -1024,7 +1035,7 @@
 
 /*** Contact Start ***/
 .contact {
-    background: rgba(246, 225, 203, 0.9),;
+    background:rgba(250, 238, 225, 0.9);
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -1072,6 +1083,9 @@
 /* Testimonial Section Title Start */
 
 /*contact section title*/
+.contact{
+    background-color: rgba(238, 173, 95, 0.9);
+}
 .contact .section-title {
     max-width: 900px;
     text-align: center;
@@ -1163,7 +1177,16 @@
     letter-spacing: 2px;
     color: var(--bs-primary);
 }
+.btn-orange {
+    background-color: #f16a1c !important;
+    border-color: #f16a1c !important;
+}
 
+.btn-orange:hover {
+    background-color: #faf8f7 !important;
+    border-color: #d15610 !important;
+    color: #f16a1c !important;
+}
 /*** Footer End ***/
 
 /*** copyright Start ***/
