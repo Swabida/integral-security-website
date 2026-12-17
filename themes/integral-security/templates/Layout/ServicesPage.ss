@@ -47,24 +47,18 @@
     </div>
 </div>
 <!-- Services End -->
-<!-- Testimonial Start -->
-<div class="container-fluid testimonial py-5 wow zoomInDown" data-wow-delay="0.1s">
-    <div class="container py-4">
-        <div class="section-title text-center mb-4">
-            <div class="sub-style d-inline-block">
-                <h4 class="sub-title px-3 mb-0">$TestimonialTitle</h4>
-            </div>
-            <h1 class="display-5 mb-0">$TestimonialSubtitle</h1>
-        </div>
 
+<!-- Testimonial Start -->
+<div class="container-fluid testimonial py-5">
+    <div class="container py-4">
         <div class="testimonial-carousel owl-carousel">
             <% if $HomeTestimonials %>
                 <% loop $HomeTestimonials %>
                     <div class="testimonial-item">
                         <div class="testimonial-card">
-                            
-                            <!-- Top row: Stars (left) + Avatar (right) -->
-                            <div class="d-flex justify-content-between align-items-start mb-3">
+
+                            <!-- Top row: Stars + Avatar -->
+                            <div class="testimonial-header">
                                 <div class="testimonial-stars">
                                     <i class="fas fa-star"></i>
                                     <i class="fas fa-star"></i>
@@ -80,12 +74,20 @@
                                     </div>
                                 <% end_if %>
                             </div>
-                            <p class="testimonial-quote">"$Quote"</p>
+
+                            <!-- Quote -->
+                            <p class="testimonial-quote">$Quote</p>
+
+                            <!-- Company -->
                             <% if $Company %>
                                 <div class="testimonial-company">$Company</div>
                             <% end_if %>
+
+                            <!-- Divider -->
                             <hr class="testimonial-divider">
-                            <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+
+                            <!-- Name + Role -->
+                            <div class="testimonial-footer">
                                 <div>
                                     <h5 class="testimonial-name mb-0">$ClientName</h5>
                                     <p class="testimonial-role mb-0">$Role</p>

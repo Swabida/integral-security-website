@@ -11,8 +11,8 @@
     <div class="row gx-0 align-items-center" style="height: 45px;">
         <div class="col-lg-8 text-center text-lg-start mb-lg-0">
             <div class="d-flex flex-wrap">
-                <a href="#" class="text-light me-4"><i class="fas fa-map-marker-alt text-primary me-2"></i>Find A Location</a>
-                <a href="#" class="text-light me-4"><i class="fas fa-phone-alt text-primary me-2"></i>+01234567890</a>
+                <a href="#" class="text-light me-4"><i class="fas fa-map-marker-alt text-primary me-2"></i>Accra, Ghana</a>
+                <a href="#" class="text-light me-4"><i class="fas fa-phone-alt text-primary me-2"></i>+233 000 000 000</a>
                 <a href="#" class="text-light me-0"><i class="fas fa-envelope text-primary me-2"></i>info@integralsecurity.com</a>
             </div>
         </div>
@@ -32,7 +32,7 @@
 <div class="container-fluid position-relative p-0">
     <nav class="navbar navbar-expand-lg navbar-light px-4 px-lg-5 py-3 py-lg-0">
         <a href="/" class="navbar-brand p-0">
-          <img src="/themes/integral-security/images/logo.png" alt="Integral Security" style="max-height: 80px;">
+          <img src="/themes/integral-security/images/logo_transparent.png" alt="Integral Security" style="max-height: 80px;">
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
             <span class="fa fa-bars"></span>
@@ -40,8 +40,8 @@
         <div class="collapse navbar-collapse" id="navbarCollapse">
             <div class="navbar-nav ms-auto py-0">
                 <a href="/" class="nav-item nav-link">Home</a>
-            <a href="/about-us" class="nav-item nav-link">About Us</a>
-            <a href="/services" class="nav-item nav-link">Services</a>
+                <a href="/about-us" class="nav-item nav-link">About Us</a>
+                <a href="/services" class="nav-item nav-link">Services</a>
                 <div class="nav-item dropdown">
                     <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
                     <div class="dropdown-menu m-0">

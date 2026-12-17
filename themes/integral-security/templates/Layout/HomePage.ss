@@ -10,10 +10,19 @@
             </div>
         <% end_if %>
 
-        <div class="carousel-caption">
-            <div class="carousel-caption-content p-3">
-                <h1 class="text-white text-uppercase fw-bold mb-4" style="letter-spacing: 3px;">$Hero1Title</h1>
-                <p class="display-4 text-white mb-4">$Hero1Subtitle</p>
+         <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <div class="hero-text-wrap">
+                            <p class="hero-eyebrow">$Hero1Subtitle</p>
+                            <div class="hero-accent-line"></div>
+                            <h1 class="hero-title">$Hero1Title</h1>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
@@ -27,16 +36,26 @@
             </div>
         <% end_if %>
 
-        <div class="carousel-caption">
-            <div class="carousel-caption-content p-3">
-                <h1 class="text-white text-uppercase fw-bold mb-4" style="letter-spacing: 3px;">$Hero2Title</h1>
-                <p class="display-4 text-white mb-4 animated slideInDown">$Hero2Subtitle</p>
+                <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <div class="hero-text-wrap">
+                            <p class="hero-eyebrow">$Hero2Subtitle</p>
+                            <div class="hero-accent-line"></div>
+                            <h1 class="hero-title">$Hero2Title</h1>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
 
 </div>
 <!-- Carousel End -->
+
 
 <!-- Services Start -->
 <div class="container-fluid service py-5">
@@ -100,8 +119,8 @@
                     <div class="row g-4 justify-content-center">
                         <% if $HomeValues %>
                             <% loop $HomeValues %>
-                                <div class="col-md-6 col-lg-4">
-                                    <div class="value-card h-100">
+                                <div class="col-md-6 col-lg-4 ">
+                                    <div class="value-card h-100 w-100">
                                         <div class="d-flex justify-content-between align-items-start mb-4">
                                             <div class="value-icon">
                                                 <% if $IconSVG %>
@@ -203,21 +222,16 @@
 <!-- Team End -->
 
 <!-- Testimonial Start -->
-<div class="container-fluid testimonial py-5 wow zoomInDown" data-wow-delay="0.1s">
+<div class="container-fluid testimonial py-5">
     <div class="container py-4">
-        <div class="section-title text-center mb-4">
-            <div class="sub-style d-inline-block">
-                <h4 class="sub-title px-3 mb-0">$TestimonialTitle</h4>
-            </div>
-            <h1 class="display-5 mb-0">$TestimonialSubtitle</h1>
-        </div>
-
         <div class="testimonial-carousel owl-carousel">
             <% if $HomeTestimonials %>
                 <% loop $HomeTestimonials %>
                     <div class="testimonial-item">
                         <div class="testimonial-card">
-                            <div class="d-flex justify-content-between align-items-start mb-3">
+
+                            <!-- Top row: Stars + Avatar -->
+                            <div class="testimonial-header">
                                 <div class="testimonial-stars">
                                     <i class="fas fa-star"></i>
                                     <i class="fas fa-star"></i>
@@ -233,12 +247,20 @@
                                     </div>
                                 <% end_if %>
                             </div>
-                            <p class="testimonial-quote">"$Quote"</p>
+
+                            <!-- Quote -->
+                            <p class="testimonial-quote">$Quote</p>
+
+                            <!-- Company -->
                             <% if $Company %>
                                 <div class="testimonial-company">$Company</div>
                             <% end_if %>
+
+                            <!-- Divider -->
                             <hr class="testimonial-divider">
-                            <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+
+                            <!-- Name + Role -->
+                            <div class="testimonial-footer">
                                 <div>
                                     <h5 class="testimonial-name mb-0">$ClientName</h5>
                                     <p class="testimonial-role mb-0">$Role</p>
@@ -253,7 +275,6 @@
     </div>
 </div>
 <!-- Testimonial End -->
-
 
 
 <!-- Back to Top -->

@@ -13,61 +13,75 @@
 <!-- Contact Start -->
 <div class="container-fluid contact py-5">
     <div class="container py-5">
-        <div class="row g-4 align-items-stretch">
 
-            <!-- LEFT: Dark Contact Information Card -->
-            <div class="col-lg-4">
-                <div class="contact-info-panel h-100 p-4 p-lg-5 d-flex flex-column justify-content-between">
-                    <div>
-                        <h3 class="text-white mb-5 fw-normal">Contact information</h3>
+        <div class="row g-4 justify-content-center align-items-stretch">
 
-                        <!-- Phone -->
-                        <div class="d-flex align-items-center mb-4">
-                            <i class="fas fa-phone-alt text-white-50 me-3"></i>
-                            <span class="text-white">$Phone1</span>
-                        </div>
+            <!-- LEFT COLUMN -->
+            <div class="col-lg-6 d-flex flex-column">
+                <p class="contact-top-label text-center mb-3">$InfoLabel</p>
 
-                        <!-- Email -->
-                        <div class="d-flex align-items-center mb-4">
-                            <i class="fas fa-envelope text-white-50 me-3"></i>
-                            <span class="text-white">$Email1</span>
-                        </div>
+                <div class="contact-glass-card flex-grow-1">
+                    <h2 class="contact-info-heading mb-3">$InfoHeading</h2>
 
-                        <!-- Address -->
-                        <div class="d-flex align-items-start mb-5">
-                            <i class="fas fa-map-marker-alt text-white-50 me-3 mt-1"></i>
-                            <span class="text-white">$AddressText</span>
-                        </div>
+                    <% if $InfoDescription %>
+                        <p class="contact-info-desc mb-4">$InfoDescription</p>
+                    <% end_if %>
 
-                        <!-- Business Hours -->
-                        <div class="d-flex align-items-center mt-5">
-                            <div>
-                                <p class="text-white-50 mb-1 small">$BusinessDays</p>
-                                <div class="d-flex align-items-center">
-                                    <i class="far fa-clock text-white-50 me-3"></i>
-                                    <span class="text-white">$BusinessHours</span>
-                                </div>
-                            </div>
-                        </div>
+                    <div class="contact-detail d-flex align-items-center mb-3">
+                        <span class="contact-icon"><i class="fas fa-envelope"></i></span>
+                        <span class="contact-text">$EmailLabel</span>
                     </div>
 
-                    <!-- Social Icons at bottom -->
-                    <div class="d-flex gap-4 mt-5 pt-4">
-                        <% if $FacebookURL %><a href="$FacebookURL" class="text-white fs-5"><i class="fab fa-facebook-f"></i></a><% end_if %>
-                        <% if $LinkedInURL %><a href="$LinkedInURL" class="text-white fs-5"><i class="fab fa-linkedin-in"></i></a><% end_if %>
-                        <% if $InstagramURL %><a href="$InstagramURL" class="text-white fs-5"><i class="fab fa-instagram"></i></a><% end_if %>
+                    <div class="contact-detail d-flex align-items-center mb-3">
+                        <span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span>
+                        <span class="contact-text">$AddressLabel</span>
                     </div>
+
+                    <div class="contact-detail d-flex align-items-center mb-3">
+                        <span class="contact-icon"><i class="fas fa-phone-alt"></i></span>
+                        <span class="contact-text">$PhoneLabel</span>
+                    </div>
+
+                    <% if $BusinessHours %>
+                        <div class="contact-detail d-flex align-items-center">
+                            <span class="contact-icon"><i class="fas fa-clock"></i></span>
+                            <span class="contact-text">$BusinessHours</span>
+                        </div>
+                    <% end_if %>
                 </div>
             </div>
 
-            <!-- RIGHT: Contact Form -->
-            <div class="col-lg-8">
-                <div class="contact-form-panel h-100 p-4 p-lg-5">
+            <!-- RIGHT COLUMN -->
+            <div class="col-lg-6 d-flex flex-column">
+                <p class="contact-top-label text-center mb-3">$FormLabel</p>
+
+                <div class="contact-glass-card flex-grow-1">
                     $ContactForm
                 </div>
             </div>
 
         </div>
+
+        <!-- MAP -->
+        <% if $MapEmbedURL %>
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="contact-map-wrap">
+                        <iframe src="$MapEmbedURL"
+                                width="100%"
+                                height="450"
+                                style="border:0; border-radius:16px; display:block;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        <% end_if %>
+
     </div>
 </div>
 <!-- Contact End -->
+
+<!-- Back to Top -->
+<a href="#" class="btn btn-primary btn-lg-square back-to-top"><i class="fa fa-arrow-up"></i></a>   
