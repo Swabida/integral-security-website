@@ -47,34 +47,51 @@
     </div>
 </div>
 <!-- Services End -->
-
 <!-- Testimonial Start -->
-<div class="container-fluid testimonial w-100 py-5 wow zoomInDown" data-wow-delay="0.1s">
-    <div class="container py-5">
-        <div class="section-title mb-5">
-            <div class="sub-style">
+<div class="container-fluid testimonial py-5 wow zoomInDown" data-wow-delay="0.1s">
+    <div class="container py-4">
+        <div class="section-title text-center mb-4">
+            <div class="sub-style d-inline-block">
                 <h4 class="sub-title px-3 mb-0">$TestimonialTitle</h4>
             </div>
-            <h1 class="display-5 mb-4">$TestimonialSubtitle</h1>
+            <h1 class="display-5 mb-0">$TestimonialSubtitle</h1>
         </div>
+
         <div class="testimonial-carousel owl-carousel">
             <% if $HomeTestimonials %>
                 <% loop $HomeTestimonials %>
                     <div class="testimonial-item">
-                        <div class="testimonial-inner p-5">
-                            <div class="text-center">
-                                <p class="text-black fs-7 p-3 pt-3">$Quote</p>
-                                <h5 class="mb-2">$ClientName</h5>
-                                <h5 class="mb-2">$Role</h5>
-                                <p class="mb-2 text-black-50">$Company</p>
-                                <div class="d-flex justify-content-center">
-                                    <i class="fas fa-star text-secondary"></i>
-                                    <i class="fas fa-star text-secondary"></i>
-                                    <i class="fas fa-star text-secondary"></i>
-                                    <i class="fas fa-star text-secondary"></i>
-                                    <i class="fas fa-star text-secondary"></i>
+                        <div class="testimonial-card">
+                            
+                            <!-- Top row: Stars (left) + Avatar (right) -->
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div class="testimonial-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <% if $Photo %>
+                                    <img src="$Photo.Fill(80,80).URL" alt="$ClientName" class="testimonial-avatar">
+                                <% else %>
+                                    <div class="testimonial-avatar-placeholder">
+                                        <i class="fas fa-user"></i>
+                                    </div>
+                                <% end_if %>
+                            </div>
+                            <p class="testimonial-quote">"$Quote"</p>
+                            <% if $Company %>
+                                <div class="testimonial-company">$Company</div>
+                            <% end_if %>
+                            <hr class="testimonial-divider">
+                            <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+                                <div>
+                                    <h5 class="testimonial-name mb-0">$ClientName</h5>
+                                    <p class="testimonial-role mb-0">$Role</p>
                                 </div>
                             </div>
+
                         </div>
                     </div>
                 <% end_loop %>

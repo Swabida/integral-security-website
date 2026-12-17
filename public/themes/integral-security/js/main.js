@@ -50,7 +50,14 @@
         navText: [
             '<i class="bi bi-arrow-left"></i>',
             '<i class="bi bi-arrow-right"></i>'
-        ]
+        ],
+        responsive: {
+          0: { items: 1 },
+          576: { items: 1 },
+          768: { items: 1 },
+          992: { items: 1 },
+          1200: { items: 1 }
+        }
     });
 
     // Modal Video

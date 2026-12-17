@@ -29,8 +29,8 @@
 <!-- Topbar End -->
 
 <!-- Navbar Start -->
-<div class="container-fluid position-relative  p-0">
-    <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 px-lg-5 py-3 py-lg-0">
+<div class="container-fluid position-relative p-0">
+    <nav class="navbar navbar-expand-lg navbar-light px-4 px-lg-5 py-3 py-lg-0">
         <a href="/" class="navbar-brand p-0">
           <img src="/themes/integral-security/images/logo.png" alt="Integral Security" style="max-height: 80px;">
         </a>

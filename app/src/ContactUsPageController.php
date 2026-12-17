@@ -6,9 +6,8 @@ use SilverStripe\Forms\FormAction;
 use SilverStripe\Forms\TextField;
 use SilverStripe\Forms\EmailField;
 use SilverStripe\Forms\TextareaField;
-use SilverStripe\Forms\RequiredFields;
-use SilverStripe\Control\Email\Email;
 use SilverStripe\Forms\Validation\RequiredFieldsValidator;
+use SilverStripe\Control\Email\Email;
 
 class ContactUsPageController extends PageController
 {
@@ -17,19 +16,34 @@ class ContactUsPageController extends PageController
     public function ContactForm()
     {
         $fields = FieldList::create(
-            TextField::create('Name', 'Your Name')->addExtraClass('form-control bg-transparent border border-white text-white'),
-            EmailField::create('Email', 'Your Email')->addExtraClass('form-control bg-transparent border border-white text-white'),
-            TextField::create('Phone', 'Your Phone')->addExtraClass('form-control bg-transparent border border-white text-white'),
-            TextField::create('Project', 'Your Project')->addExtraClass('form-control bg-transparent border border-white text-white'),
-            TextField::create('Subject', 'Subject')->addExtraClass('form-control bg-transparent border border-white text-white'),
-            TextareaField::create('Message', 'Message')->setRows(5)->addExtraClass('form-control bg-transparent border border-white text-white')
+            TextField::create('FirstName', 'First name')
+                ->setAttribute('placeholder', 'First name')
+                ->addExtraClass('form-control rounded-0 py-3'),
+
+            TextField::create('LastName', 'Last name')
+                ->setAttribute('placeholder', 'Last name')
+                ->addExtraClass('form-control rounded-0 py-3'),
+
+            EmailField::create('Email', 'Email')
+                ->setAttribute('placeholder', 'email@example.com')
+                ->addExtraClass('form-control rounded-0 py-3'),
+
+            TextField::create('Phone', 'Phone number')
+                ->setAttribute('placeholder', '+1 (555) 000-0000')
+                ->addExtraClass('form-control rounded-0 py-3'),
+
+            TextareaField::create('Message', 'Message')
+                ->setAttribute('placeholder', 'Your message')
+                ->setRows(5)
+                ->addExtraClass('form-control rounded-0 py-3')
         );
 
         $actions = FieldList::create(
-            FormAction::create('submit', 'Send Message')->addExtraClass('btn btn-light text-primary w-100 py-3')
+            FormAction::create('submit', 'Send message')
+                ->addExtraClass('btn btn-danger rounded-0 px-4 py-3 mt-2')
         );
 
-        $required = RequiredFieldsValidator::create(['Name', 'Email', 'Message']);
+        $required = RequiredFieldsValidator::create(['FirstName', 'Email', 'Message']);
 
         return Form::create($this, 'ContactForm', $fields, $actions, $required);
     }
@@ -39,15 +53,13 @@ class ContactUsPageController extends PageController
         $email = Email::create();
         $email->setTo('info@integralsecurity.com');
         $email->setFrom($data['Email']);
-        $email->setSubject("New Contact Form: {$data['Subject']}");
+        $email->setSubject("New Contact Message from {$data['FirstName']} {$data['LastName']}");
 
         $body = "
             <h2>New Contact Message</h2>
-            <p><strong>Name:</strong> {$data['Name']}</p>
+            <p><strong>Name:</strong> {$data['FirstName']} {$data['LastName']}</p>
             <p><strong>Email:</strong> {$data['Email']}</p>
             <p><strong>Phone:</strong> {$data['Phone']}</p>
-            <p><strong>Project:</strong> {$data['Project']}</p>
-            <p><strong>Subject:</strong> {$data['Subject']}</p>
             <p><strong>Message:</strong></p>
             <p>{$data['Message']}</p>
         ";

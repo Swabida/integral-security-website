@@ -4,7 +4,9 @@
         <div class="row g-5">
             <div class="col-md-6 col-lg-6 col-xl-3">
                 <div class="footer-item d-flex flex-column">
-                    <h4 class="text-white mb-4"><i class="fas fa-star-of-life me-3"></i>Integral Security</h4>
+                    <a href="/" class="navbar-brand p-0">
+                      <img src="/themes/integral-security/images/logo.png" alt="Integral Security" style="max-height: 80px;">
+                    </a>
                     <div class="d-flex align-items-center">
                         <i class="fas fa-share fa-2x text-white me-2"></i>
                         <a class="btn-square btn btn-orange text-white rounded-circle mx-1" href="#"><i class="fab fa-facebook-f"></i></a>
@@ -50,7 +52,7 @@
 
 <!-- Copyright Start -->
 <div class="container-fluid copyright py-4">
-    <div class="container">
+    <div class="container align-items-center">
         <div class="row g-4 align-items-center">
             <div class="col-md-6 text-center text-md-start mb-md-0">
                 <span class="text-white"><i class="fas fa-copyright text-light me-2"></i>2026 Integral Security. All rights reserved.</span>

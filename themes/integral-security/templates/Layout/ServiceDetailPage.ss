@@ -1,32 +1,31 @@
 <!-- Feature Boxes Start -->
-<div class="container-fluid feature py-5 wow fadeInUp" data-wow-delay="0.1s">
-    <div class="container py-5">
-        <h1 class="display-3 mb-4 text-center">$Heading</h1>
-        <div class="p-4 pt-1 text-center">
-          <h4 class="mb-4">$ShortDescription</h4>
+<section class="feature-section py-5 wow fadeInUp" data-wow-delay="0.1s">
+    <div class="container py-4">
+
+        <div class="text-center mb-5">
+            <h1 class="display-4 fw-bold text-dark mb-3">$Heading</h1>
+            <p class="lead text-muted mx-auto" style="max-width: 700px;">$ShortDescription</p>
         </div>
+
         <div class="row g-4 justify-content-center">
             <% if $FeatureBoxes %>
                 <% loop $FeatureBoxes %>
-                    <!-- Changed from col-xl-3 to col-lg-4 for 3 per row -->
                     <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.1s">
-                        <div class="row-cols-1 feature-item p-4 h-100">
-                            <div class="col-12">
-                                <div class="feature-icon mb-4 d-flex align-items-center justify-content-center">
-                                    <div class="p-3 d-inline-flex bg-white rounded align-items-center justify-content-center" style="width: 100px; height: 100px;">
-                                        <!-- Render the CMS SVG icon, or fallback to a default icon if empty -->
-                                        <% if $IconSVG %>
-                                            <div class="custom-svg-wrapper" style="width: 50px; height: 60px;">
-                                              $IconSVG.RAW
-                                            </div>
-                                        <% end_if %>
+                        <div class="feature-card h-100">
+
+                            <div class="feature-card-icon mb-4">
+                                <% if $IconSVG %>
+                                    <div class="feature-icon-svg">
+                                        $IconSVG.RAW
                                     </div>
-                                </div>
-                                <div class="feature-content d-flex flex-column">
-                                    <h5 class="mb-4">$Title</h5>
-                                    <p class="mb-0">$Text</p>
-                                </div>
+                                <% else %>
+                                    <i class="fas fa-shield-alt"></i>
+                                <% end_if %>
                             </div>
+
+                            <h4 class="feature-card-title mb-3">$Title</h4>
+                            <p class="feature-card-text mb-0">$Text</p>
+
                         </div>
                     </div>
                 <% end_loop %>
@@ -36,8 +35,9 @@
                 </div>
             <% end_if %>
         </div>
+
     </div>
-</div>
+</section>
 <!-- Feature Boxes End -->
 
 <!-- Back to Top -->
