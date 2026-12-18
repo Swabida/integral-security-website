@@ -1,10 +1,12 @@
+<% include PageHeader %>
+
 <!-- Feature Boxes Start -->
 <section class="feature-section py-5 wow fadeInUp" data-wow-delay="0.1s">
     <div class="container py-4">
 
         <div class="text-center mb-5">
-            <h1 class="display-4 fw-bold text-dark mb-3">$Heading</h1>
-            <p class="lead text-muted mx-auto" style="max-width: 700px;">$ShortDescription</p>
+            <h1 class="display-4 fw-bold text-dark mb-3"><% if $Heading %>$Heading<% else %>$Title<% end_if %></h1>
+            <% if $ShortDescription %><p class="lead text-muted mx-auto" style="max-width: 700px;">$ShortDescription</p><% end_if %>
         </div>
 
         <div class="row g-4 justify-content-center">
@@ -29,16 +31,9 @@
                         </div>
                     </div>
                 <% end_loop %>
-            <% else %>
-                <div class="col-12 text-center">
-                    <p class="text-muted">No feature boxes yet. Go to the CMS → Add Box.</p>
-                </div>
             <% end_if %>
         </div>
 
     </div>
 </section>
 <!-- Feature Boxes End -->
-
-<!-- Back to Top -->
-<a href="#" class="btn btn-primary btn-lg-square back-to-top"><i class="fa fa-arrow-up"></i></a>

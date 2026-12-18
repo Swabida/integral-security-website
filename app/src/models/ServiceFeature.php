@@ -2,6 +2,7 @@
 
 use SilverStripe\ORM\DataObject;
 use SilverStripe\Forms\FieldList;
+use SilverStripe\Forms\NumericField;
 use SilverStripe\Forms\TextField;
 use SilverStripe\Forms\TextareaField;
 
@@ -35,7 +36,7 @@ class ServiceFeature extends DataObject
                 ->setDescription('Paste the full <svg>...</svg> code for this box.'),
             TextField::create('Title', 'Box Title'),
             TextareaField::create('Text', 'Box Text')->setRows(3),
-            TextField::create('SortOrder', 'Sort Order')
+            NumericField::create('SortOrder', 'Sort Order')
                 ->setDescription('Lower numbers appear first')
         );
     }

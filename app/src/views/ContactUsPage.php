@@ -1,65 +1,43 @@
 <?php
 
 use SilverStripe\Forms\FieldList;
-use SilverStripe\Forms\TextField;
+use SilverStripe\Forms\LiteralField;
 use SilverStripe\Forms\TextareaField;
+use SilverStripe\Forms\TextField;
 
 class ContactUsPage extends Page
 {
     private static $table_name = 'ContactUsPage';
 
     private static $db = [
-        'HeaderTitle'      => 'Varchar(255)',
-        'HeaderHome'       => 'Varchar(50)',
-
         // Left card
-        'InfoLabel'        => 'Varchar(100)',
-        'InfoHeading'      => 'Varchar(255)',
-        'InfoDescription'  => 'Text',
-        'EmailLabel'       => 'Varchar(100)',
-        'AddressLabel'     => 'Text',
-        'PhoneLabel'       => 'Varchar(100)',
+        'InfoLabel'       => 'Varchar(100)',
+        'InfoHeading'     => 'Varchar(255)',
+        'InfoDescription' => 'Text',
 
         // Right form header
-        'FormLabel'        => 'Varchar(100)',
-
-        // Socials
-        'FacebookURL'      => 'Varchar(255)',
-        'TwitterURL'       => 'Varchar(255)',
-        'InstagramURL'     => 'Varchar(255)',
-        'LinkedInURL'      => 'Varchar(255)',
+        'FormLabel'       => 'Varchar(100)',
 
         // Map
-        'MapEmbedURL'      => 'Text',
+        'MapEmbedURL'     => 'Text',
+    ];
+
+    private static $defaults = [
+        'InfoLabel'   => 'Contact Info',
+        'InfoHeading' => 'Get in Touch',
+        'FormLabel'   => 'Contact Form',
     ];
 
     public function getCMSFields(): FieldList
     {
         $fields = parent::getCMSFields();
 
-        $fields->addFieldsToTab('Root.Header', [
-            TextField::create('HeaderTitle', 'Page Title')->setValue('Contact Us'),
-            TextField::create('HeaderHome', 'Home Label')->setValue('Home'),
-        ]);
-
-        $fields->addFieldsToTab('Root.LeftCard', [
-            TextField::create('InfoLabel', 'Small Label')->setValue('Contact Info Section'),
-            TextField::create('InfoHeading', 'Heading')->setValue('Get in Touch'),
+        $fields->addFieldsToTab('Root.ContactInfo', [
+            TextField::create('InfoLabel', 'Small Label'),
+            TextField::create('InfoHeading', 'Heading'),
             TextareaField::create('InfoDescription', 'Description')->setRows(3),
-            TextField::create('EmailLabel', 'Email Address')->setValue('info@intergralsecurity.com'),
-            TextareaField::create('AddressLabel', 'Address')->setRows(2),
-            TextField::create('PhoneLabel', 'Phone Number'),
-        ]);
-
-        $fields->addFieldsToTab('Root.RightForm', [
-            TextField::create('FormLabel', 'Form Small Label')->setValue('Contact Form'),
-        ]);
-
-        $fields->addFieldsToTab('Root.Socials', [
-            TextField::create('FacebookURL', 'Facebook URL'),
-            TextField::create('TwitterURL', 'Twitter / X URL'),
-            TextField::create('InstagramURL', 'Instagram URL'),
-            TextField::create('LinkedInURL', 'LinkedIn URL'),
+            LiteralField::create('DetailsNote', '<p class="alert alert-info">Email, phone, address, business hours and social links are edited under Settings → Contact Details.</p>'),
+            TextField::create('FormLabel', 'Form Small Label'),
         ]);
 
         $fields->addFieldsToTab('Root.Map', [

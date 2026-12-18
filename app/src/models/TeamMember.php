@@ -1,12 +1,16 @@
 <?php
 
-use SilverStripe\ORM\DataObject;
-use SilverStripe\Assets\Image;
 use SilverStripe\AssetAdmin\Forms\UploadField;
+use SilverStripe\Assets\Image;
 use SilverStripe\Forms\FieldList;
-use SilverStripe\Forms\TextField;
+use SilverStripe\Forms\NumericField;
 use SilverStripe\Forms\TextareaField;
+use SilverStripe\Forms\TextField;
+use SilverStripe\ORM\DataObject;
 
+/**
+ * A team member, edited on the About Us page and also shown on the Home page.
+ */
 class TeamMember extends DataObject
 {
     private static $table_name = 'TeamMember';
@@ -21,9 +25,8 @@ class TeamMember extends DataObject
     ];
 
     private static $has_one = [
-        'Photo'    => Image::class,
-        'HomePage' => HomePage::class,
-        'AboutUsPage'=> AboutUsPage::class, 
+        'Photo'       => Image::class,
+        'AboutUsPage' => AboutUsPage::class,
     ];
 
     private static $owns = ['Photo'];
@@ -31,8 +34,9 @@ class TeamMember extends DataObject
     private static $default_sort = 'SortOrder ASC';
 
     private static $summary_fields = [
-        'Name' => 'Name',
-        'Role' => 'Role',
+        'Name'      => 'Name',
+        'Role'      => 'Role',
+        'SortOrder' => 'Order',
     ];
 
     public function getCMSFields(): FieldList
@@ -45,8 +49,9 @@ class TeamMember extends DataObject
             TextareaField::create('Bio1', 'Full Bio Paragraph 1')->setRows(4),
             TextareaField::create('Bio2', 'Full Bio Paragraph 2')->setRows(4),
             TextField::create('BioLink', 'Read More Link')
-                ->setDescription('e.g. /about-us or /team/robert-maxted'),
-            TextField::create('SortOrder', 'Sort Order')
+                ->setDescription('Optional. If set, "Read About" links here instead of opening the bio in a popup.'),
+            NumericField::create('SortOrder', 'Sort Order')
+                ->setDescription('Lower numbers appear first')
         );
     }
 }

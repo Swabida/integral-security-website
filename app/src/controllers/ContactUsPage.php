@@ -10,6 +10,7 @@ use SilverStripe\Forms\FormAction;
 use SilverStripe\Forms\TextareaField;
 use SilverStripe\Forms\TextField;
 use SilverStripe\Forms\Validation\RequiredFieldsValidator;
+use SilverStripe\SiteConfig\SiteConfig;
 
 class ContactUsPageController extends PageController
 {
@@ -120,14 +121,14 @@ class ContactUsPageController extends PageController
     }
 
     /**
-     * The address shown on the Contact page, if it is a valid email address,
-     * otherwise the site's admin email.
+     * The contact email from Settings → Contact Details, if it is a valid email
+     * address, otherwise the site's admin email.
      */
     private function getRecipient(): string|array
     {
-        $pageAddress = trim((string) $this->data()->EmailLabel);
-        if (filter_var($pageAddress, FILTER_VALIDATE_EMAIL)) {
-            return $pageAddress;
+        $address = trim((string) SiteConfig::current_site_config()->ContactEmail);
+        if (filter_var($address, FILTER_VALIDATE_EMAIL)) {
+            return $address;
         }
 
         return Email::config()->get('admin_email');

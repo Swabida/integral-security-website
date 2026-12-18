@@ -3,6 +3,8 @@
 namespace {
 
     use SilverStripe\CMS\Controllers\ContentController;
+    use SilverStripe\Model\List\ArrayList;
+    use SilverStripe\Model\List\SS_List;
     use SilverStripe\View\Requirements;
 
     class PageController extends ContentController
@@ -35,6 +37,51 @@ namespace {
             ]);
 
             Requirements::set_force_js_to_bottom(true);
+        }
+
+        /*
+         * Shared content. Each list is edited on one page in the CMS and can be
+         * shown on any page through these methods.
+         */
+
+        /** Service cards, edited on the Services page. */
+        public function SiteServices(): SS_List
+        {
+            $page = $this->ServicesHolder();
+            return $page ? $page->Services() : ArrayList::create();
+        }
+
+        /** Company values, edited on the About Us page. */
+        public function SiteValues(): SS_List
+        {
+            $page = AboutUsPage::get()->first();
+            return $page ? $page->HomeValues() : ArrayList::create();
+        }
+
+        /** Team members, edited on the About Us page. */
+        public function SiteTeamMembers(): SS_List
+        {
+            $page = AboutUsPage::get()->first();
+            return $page ? $page->TeamMembers() : ArrayList::create();
+        }
+
+        /** Client testimonials, edited on the Home page. */
+        public function SiteTestimonials(): SS_List
+        {
+            $page = HomePage::get()->first();
+            return $page ? $page->HomeTestimonials() : ArrayList::create();
+        }
+
+        /** The Services page, for links to the full list. */
+        public function ServicesHolder(): ?ServicesPage
+        {
+            return ServicesPage::get()->first();
+        }
+
+        /** All service detail pages, for the footer and navigation. */
+        public function ServiceDetailPages(): SS_List
+        {
+            return ServiceDetailPage::get()->filter('ShowInMenus', true);
         }
     }
 }

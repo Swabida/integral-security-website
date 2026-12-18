@@ -1,14 +1,4 @@
-<!-- Header Start -->
-<div class="container-fluid bg-breadcrumb">
-    <div class="container text-center py-5" style="max-width: 900px;">
-        <h3 class="text-white display-3 mb-4 wow fadeInDown" data-wow-delay="0.1s">$HeaderTitle</h3>
-        <ol class="breadcrumb justify-content-center mb-0 wow fadeInDown" data-wow-delay="0.3s">
-            <li class="breadcrumb-item"><a href="/">$HeaderHome</a></li>
-            <li class="breadcrumb-item active text-primary">$HeaderTitle</li>
-        </ol>
-    </div>
-</div>
-<!-- Header End -->
+<% include PageHeader %>
 
 <!-- Contact Start -->
 <div class="container-fluid contact py-5">
@@ -27,25 +17,31 @@
                         <p class="contact-info-desc mb-4">$InfoDescription</p>
                     <% end_if %>
 
-                    <div class="contact-detail d-flex align-items-center mb-3">
-                        <span class="contact-icon"><i class="fas fa-envelope"></i></span>
-                        <span class="contact-text">$EmailLabel</span>
-                    </div>
+                    <% if $SiteConfig.ContactEmail %>
+                        <div class="contact-detail d-flex align-items-center mb-3">
+                            <span class="contact-icon"><i class="fas fa-envelope"></i></span>
+                            <a class="contact-text" href="mailto:$SiteConfig.ContactEmail">$SiteConfig.ContactEmail</a>
+                        </div>
+                    <% end_if %>
 
-                    <div class="contact-detail d-flex align-items-center mb-3">
-                        <span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span>
-                        <span class="contact-text">$AddressLabel</span>
-                    </div>
+                    <% if $SiteConfig.Address %>
+                        <div class="contact-detail d-flex align-items-center mb-3">
+                            <span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span>
+                            <span class="contact-text">$SiteConfig.Address</span>
+                        </div>
+                    <% end_if %>
 
-                    <div class="contact-detail d-flex align-items-center mb-3">
-                        <span class="contact-icon"><i class="fas fa-phone-alt"></i></span>
-                        <span class="contact-text">$PhoneLabel</span>
-                    </div>
+                    <% if $SiteConfig.ContactPhone %>
+                        <div class="contact-detail d-flex align-items-center mb-3">
+                            <span class="contact-icon"><i class="fas fa-phone-alt"></i></span>
+                            <a class="contact-text" href="tel:$SiteConfig.ContactPhoneLink">$SiteConfig.ContactPhone</a>
+                        </div>
+                    <% end_if %>
 
-                    <% if $BusinessHours %>
+                    <% if $SiteConfig.BusinessHours %>
                         <div class="contact-detail d-flex align-items-center">
                             <span class="contact-icon"><i class="fas fa-clock"></i></span>
-                            <span class="contact-text">$BusinessHours</span>
+                            <span class="contact-text">$SiteConfig.BusinessHours</span>
                         </div>
                     <% end_if %>
                 </div>
@@ -82,6 +78,3 @@
     </div>
 </div>
 <!-- Contact End -->
-
-<!-- Back to Top -->
-<a href="#" class="btn btn-primary btn-lg-square back-to-top"><i class="fa fa-arrow-up"></i></a>   

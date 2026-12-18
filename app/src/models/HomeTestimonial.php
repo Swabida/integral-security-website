@@ -1,28 +1,31 @@
 <?php
 
-use SilverStripe\ORM\DataObject;
-use SilverStripe\Assets\Image;
 use SilverStripe\AssetAdmin\Forms\UploadField;
+use SilverStripe\Assets\Image;
 use SilverStripe\Forms\FieldList;
-use SilverStripe\Forms\TextField;
+use SilverStripe\Forms\NumericField;
 use SilverStripe\Forms\TextareaField;
+use SilverStripe\Forms\TextField;
+use SilverStripe\ORM\DataObject;
 
+/**
+ * A client testimonial, edited on the Home page and also shown on the Services page.
+ */
 class HomeTestimonial extends DataObject
 {
     private static $table_name = 'HomeTestimonial';
 
     private static $db = [
-        'Quote'          => 'Text',
-        'ClientName'     => 'Varchar(100)',
-        'Role'           => 'Varchar(100)',
-        'Company'        => 'Varchar(100)',
-        'SortOrder'      => 'Int',
+        'Quote'      => 'Text',
+        'ClientName' => 'Varchar(100)',
+        'Role'       => 'Varchar(100)',
+        'Company'    => 'Varchar(100)',
+        'SortOrder'  => 'Int',
     ];
 
     private static $has_one = [
-        'HomePage'     => HomePage::class,
-        'ServicesPage' => ServicesPage::class,
-        'Photo'        => Image::class,
+        'HomePage' => HomePage::class,
+        'Photo'    => Image::class,
     ];
 
     private static $owns = ['Photo'];
@@ -32,6 +35,7 @@ class HomeTestimonial extends DataObject
     private static $summary_fields = [
         'ClientName' => 'Client Name',
         'Company'    => 'Company',
+        'SortOrder'  => 'Order',
     ];
 
     public function getCMSFields(): FieldList
@@ -43,7 +47,8 @@ class HomeTestimonial extends DataObject
             TextField::create('ClientName', 'Client Name'),
             TextField::create('Role', 'Client Role'),
             TextField::create('Company', 'Client Company'),
-            TextField::create('SortOrder', 'Sort Order')
+            NumericField::create('SortOrder', 'Sort Order')
+                ->setDescription('Lower numbers appear first')
         );
     }
 }

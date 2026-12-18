@@ -1,10 +1,14 @@
 <?php
 
-use SilverStripe\ORM\DataObject;
 use SilverStripe\Forms\FieldList;
-use SilverStripe\Forms\TextField;
+use SilverStripe\Forms\NumericField;
 use SilverStripe\Forms\TextareaField;
+use SilverStripe\Forms\TextField;
+use SilverStripe\ORM\DataObject;
 
+/**
+ * A company value, edited on the About Us page and also shown on the Home page.
+ */
 class HomeValue extends DataObject
 {
     private static $table_name = 'HomeValue';
@@ -17,16 +21,15 @@ class HomeValue extends DataObject
     ];
 
     private static $has_one = [
-        'HomePage'    => HomePage::class,
         'AboutUsPage' => AboutUsPage::class,
     ];
 
     private static $default_sort = 'SortOrder ASC';
 
     private static $summary_fields = [
-        'IconSVG'  =>'Icon',
-        'Title' => 'Title',
-        'Text'  => 'Text',
+        'Title'     => 'Title',
+        'Text'      => 'Text',
+        'SortOrder' => 'Order',
     ];
 
     public function getCMSFields(): FieldList
@@ -34,10 +37,11 @@ class HomeValue extends DataObject
         return FieldList::create(
             TextareaField::create('IconSVG', 'Icon SVG Code')
                 ->setRows(4)
-                ->setDescription('Paste an SVG icon (optional). Leave blank for default hourglass.'),
+                ->setDescription('Paste an SVG icon (optional). Leave blank for the default hourglass.'),
             TextField::create('Title', 'Title'),
             TextareaField::create('Text', 'Text')->setRows(3),
-            TextField::create('SortOrder', 'Sort Order')
+            NumericField::create('SortOrder', 'Sort Order')
+                ->setDescription('Lower numbers appear first')
         );
     }
 }
