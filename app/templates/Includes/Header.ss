@@ -13,7 +13,7 @@
             <div class="d-flex flex-wrap">
                 <a href="#" class="text-light me-4"><i class="fas fa-map-marker-alt text-primary me-2"></i>Accra, Ghana</a>
                 <a href="#" class="text-light me-4"><i class="fas fa-phone-alt text-primary me-2"></i>+233 000 000 000</a>
-                <a href="#" class="text-light me-0"><i class="fas fa-envelope text-primary me-2"></i>info@integralsecurity.com</a>
+                <a href="#" class="text-light me-0"><i class="fas fa-envelope text-primary me-2"></i>info@intergralsecurity.com</a>
             </div>
         </div>
         <div class="col-lg-4 text-center text-lg-end">
@@ -32,7 +32,7 @@
 <div class="container-fluid position-relative p-0">
     <nav class="navbar navbar-expand-lg navbar-light px-4 px-lg-5 py-3 py-lg-0">
         <a href="/" class="navbar-brand p-0">
-          <img src="/themes/integral-security/images/logo_transparent.png" alt="Integral Security" style="max-height: 80px;">
+          <img src="$resourceURL('app/images/logo_transparent.png')" alt="Intergral Security" style="max-height: 80px;">
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
             <span class="fa fa-bars"></span>

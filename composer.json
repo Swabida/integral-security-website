@@ -1,8 +1,7 @@
 {
-    "name": "silverstripe/installer",
+    "name": "intergral-security/website",
     "type": "silverstripe-recipe",
-    "description": "The SilverStripe Framework Installer",
-    "license": "BSD-3-Clause",
+    "description": "Intergral Security website (Silverstripe CMS)",
     "require": {
         "php": "^8.3",
         "silverstripe/recipe-plugin": "~2.1.0@stable",
@@ -28,6 +27,11 @@
             ".htaccess",
             "index.php",
             "web.config"
+        ],
+        "expose": [
+            "app/css",
+            "app/javascript",
+            "app/images"
         ]
     },
     "config": {

@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "693254508a9dc25930354f7869998493",
+    "content-hash": "4baff67bf099bf153992584382d86844",
     "packages": [
         {
             "name": "composer/ca-bundle",

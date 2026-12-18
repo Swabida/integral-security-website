@@ -1,11 +1,9 @@
 ---
-Name: app-theme
+Name: mytheme
 ---
+# Templates live in app/templates (the project module); there is no separate theme folder.
 SilverStripe\View\SSViewer:
   themes:
-    - 'integral-security'
+    - '$public'
     - '$default'
   rewrite_hash_links: false
-
-SilverStripe\Core\Manifest\ModuleManifest:
-  project: app

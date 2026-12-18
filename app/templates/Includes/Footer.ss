@@ -5,7 +5,7 @@
             <div class="col-md-6 col-lg-6 col-xl-3">
                 <div class="footer-item d-flex flex-column">
                     <a href="/" class="navbar-brand p-0">
-                      <img src="/themes/integral-security/images/logo_transparent.png" alt="Integral Security" style="max-height: 80px;">
+                      <img src="$resourceURL('app/images/logo_transparent.png')" alt="Intergral Security" style="max-height: 80px;">
                     </a>
                     <div class="d-flex align-items-center mt-3">
                         <i class="fas fa-share fa-2x text-white me-2"></i>
@@ -27,7 +27,7 @@
             </div>
             <div class="col-md-6 col-lg-6 col-xl-3">
                 <div class="footer-item d-flex flex-column">
-                    <h4 class="mb-4 text-white">Integral Security Services</h4>
+                    <h4 class="mb-4 text-white">Intergral Security Services</h4>
                     <a href="/services/"><i class="fas fa-angle-right me-2"></i> All Services</a>
                     <a href="/services/architecture-advisory"><i class="fas fa-angle-right me-2"></i>Architecture Advisory</a>
                     <a href="/services/cloud-and-devsecops"><i class="fas fa-angle-right me-2"></i> Cloud and DevSecOps</a>
@@ -41,7 +41,7 @@
                 <div class="footer-item d-flex flex-column">
                     <h4 class="mb-4 text-white">Contact Info</h4>
                     <a href="#"><i class="fa fa-map-marker-alt me-2"></i> Accra, Ghana</a>
-                    <a href="mailto:info@integralsecurity.com"><i class="fas fa-envelope me-2"></i> info@integralsecurity.com</a>
+                    <a href="mailto:info@intergralsecurity.com"><i class="fas fa-envelope me-2"></i> info@intergralsecurity.com</a>
                     <a href="tel:+233000000000"><i class="fas fa-phone me-2"></i> +233 000 000 000</a>
                 </div>
             </div>
@@ -55,7 +55,7 @@
     <div class="container align-items-center">
         <div class="row g-4 align-items-center">
             <div class="col-md-6 text-center text-md-start mb-md-0">
-                <span class="text-white"><i class="fas fa-copyright text-light me-2"></i>2026 Integral Security. All rights reserved.</span>
+                <span class="text-white"><i class="fas fa-copyright text-light me-2"></i>2026 Intergral Security. All rights reserved.</span>
             </div>
         </div>
     </div>

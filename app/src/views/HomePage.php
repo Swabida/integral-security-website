@@ -51,13 +51,13 @@ class HomePage extends Page
 
         // HERO TAB — text fields + background image uploads
         $fields->addFieldsToTab('Root.Hero', [
-            TextField::create('Hero1Title', 'Slide 1 — Title')->setValue('Integral Security'),
+            TextField::create('Hero1Title', 'Slide 1 — Title')->setValue('Intergral Security'),
             TextField::create('Hero1Subtitle', 'Slide 1 — Subtitle')->setValue('Cybersecurity Advisory Delivering Comprehensive Services'),
             UploadField::create('HeroImage1', 'Slide 1 — Background Image')
                 ->setFolderName('Hero')
                 ->setDescription('Upload the background image for slide 1.'),
 
-            TextField::create('Hero2Title', 'Slide 2 — Title')->setValue('Integral Security'),
+            TextField::create('Hero2Title', 'Slide 2 — Title')->setValue('Intergral Security'),
             TextField::create('Hero2Subtitle', 'Slide 2 — Subtitle')->setValue('Cybersecurity Advisory Delivering Comprehensive Services'),
             UploadField::create('HeroImage2', 'Slide 2 — Background Image')
                 ->setFolderName('Hero')

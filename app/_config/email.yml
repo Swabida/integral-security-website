@@ -6,4 +6,4 @@ Name: app-email
 # MAILER_DSN environment variable (.env), e.g. smtp://user:pass@smtp.example.com:587
 SilverStripe\Control\Email\Email:
   admin_email:
-    info@integralsecurity.com: 'Integral Security Website'
+    info@intergralsecurity.com: 'Intergral Security Website'

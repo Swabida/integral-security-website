@@ -1,17 +1,10 @@
 <?php
 
+namespace {
 
-use SilverStripe\CMS\Model\SiteTree;
-use SilverStripe\View\Requirements;
+    use SilverStripe\CMS\Model\SiteTree;
 
-class Page extends SiteTree
-{
-    public function init()
+    class Page extends SiteTree
     {
-        parent::init();
-
-        Requirements::css('themes/css/style.css');
-        Requirements::css('themes/css/bootstrap.min.css');
-       
     }
 }

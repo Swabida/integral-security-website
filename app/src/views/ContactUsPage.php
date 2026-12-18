@@ -46,7 +46,7 @@ class ContactUsPage extends Page
             TextField::create('InfoLabel', 'Small Label')->setValue('Contact Info Section'),
             TextField::create('InfoHeading', 'Heading')->setValue('Get in Touch'),
             TextareaField::create('InfoDescription', 'Description')->setRows(3),
-            TextField::create('EmailLabel', 'Email Address')->setValue('info@integralsecurity.com'),
+            TextField::create('EmailLabel', 'Email Address')->setValue('info@intergralsecurity.com'),
             TextareaField::create('AddressLabel', 'Address')->setRows(2),
             TextField::create('PhoneLabel', 'Phone Number'),
         ]);
