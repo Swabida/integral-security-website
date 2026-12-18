@@ -1,0 +1,9 @@
+---
+Name: app-email
+---
+# Address that site emails (e.g. contact form notifications) are sent from, and the
+# fallback recipient for contact messages. The mail transport is set with the
+# MAILER_DSN environment variable (.env), e.g. smtp://user:pass@smtp.example.com:587
+SilverStripe\Control\Email\Email:
+  admin_email:
+    info@integralsecurity.com: 'Integral Security Website'
