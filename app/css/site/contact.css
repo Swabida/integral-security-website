@@ -120,6 +120,10 @@
     display: none;
 }
 
+.contact-form .field {
+    margin-bottom: 1rem;
+}
+
 .contact-form .glass-input {
     background: #f4f8fe !important;
     border: 1px solid #d0dff5 !important;

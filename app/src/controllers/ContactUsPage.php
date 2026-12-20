@@ -24,22 +24,24 @@ class ContactUsPageController extends PageController
 
     public function ContactForm()
     {
+        // The input classes are set as an attribute, not with addExtraClass(),
+        // which would also put them on each field's holder div.
         $fields = FieldList::create(
             TextField::create('Name', 'Your Name')
                 ->setMaxLength(100)
                 ->setAttribute('placeholder', 'Your Name*')
-                ->addExtraClass('form-control glass-input'),
+                ->setAttribute('class', 'form-control glass-input'),
 
             EmailField::create('Email', 'Email Address')
                 ->setMaxLength(255)
                 ->setAttribute('placeholder', 'Email Address*')
-                ->addExtraClass('form-control glass-input'),
+                ->setAttribute('class', 'form-control glass-input'),
 
             TextareaField::create('Message', 'Message')
                 ->setAttribute('placeholder', 'Write your message...')
                 ->setAttribute('maxlength', 5000)
                 ->setRows(4)
-                ->addExtraClass('form-control glass-input'),
+                ->setAttribute('class', 'form-control glass-input'),
 
             TextField::create(self::HONEYPOT_FIELD, 'Leave this field empty')
                 ->setAttribute('autocomplete', 'off')
