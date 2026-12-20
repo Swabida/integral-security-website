@@ -6,8 +6,7 @@
     padding-bottom: 4rem !important;
 }
 
-/* Carousel. !important on the Owl parts overrides the inline widths and
-   transforms Owl sets from JavaScript. */
+/* Carousel. Owl sizes and moves the slides itself. */
 .testimonial-carousel {
     position: relative;
     width: 100%;
@@ -15,31 +14,6 @@
     margin: 0 auto;
     padding: 0;
     overflow: hidden;
-}
-
-.testimonial-carousel .owl-stage-outer {
-    width: 100% !important;
-    padding: 0 !important;
-}
-
-.testimonial-carousel .owl-stage {
-    display: flex !important;
-    width: auto !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    transform: none !important;
-}
-
-.testimonial-carousel .owl-item {
-    width: 100% !important;
-    min-width: 100% !important;
-    max-width: 100% !important;
-    flex-shrink: 0 !important;
-    float: none !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    left: 0 !important;
-    transform: none !important;
 }
 
 .testimonial-carousel .testimonial-item {
