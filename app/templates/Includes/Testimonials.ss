@@ -8,13 +8,11 @@
                     <div class="testimonial-card">
 
                         <div class="testimonial-header">
-                            <div class="testimonial-stars">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
+                            <% if $RatingStars %>
+                                <div class="testimonial-stars" role="img" aria-label="Rated $StarCount out of 5">
+                                    <% loop $RatingStars %><i class="<% if $Filled %>fas<% else %>far<% end_if %> fa-star" aria-hidden="true"></i><% end_loop %>
+                                </div>
+                            <% end_if %>
                             <% if $Photo %>
                                 <img src="$Photo.Fill(80,80).URL" alt="$ClientName" class="testimonial-avatar">
                             <% else %>
