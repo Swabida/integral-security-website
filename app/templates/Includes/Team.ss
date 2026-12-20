@@ -6,9 +6,9 @@
             <div class="sub-style d-inline-block">
                 <h5 class="sub-title mb-2">$Label</h5>
             </div>
-            <h1 class="display-5 fw-normal" style="font-family: 'Playfair Display', serif;">
+            <h2 class="display-5 fw-normal" style="font-family: 'Playfair Display', serif;">
                 Meet the minds behind the company
-            </h1>
+            </h2>
         </div>
 
         <div class="row g-5 justify-content-center text-center">

@@ -5,7 +5,7 @@
     <div class="container py-4">
 
         <div class="text-center mb-5">
-            <h1 class="display-4 fw-bold text-dark mb-3"><% if $Heading %>$Heading<% else %>$Title<% end_if %></h1>
+            <h2 class="display-4 fw-bold text-dark mb-3"><% if $Heading %>$Heading<% else %>$Title<% end_if %></h2>
             <% if $ShortDescription %><p class="lead text-muted mx-auto" style="max-width: 700px;">$ShortDescription</p><% end_if %>
         </div>
 

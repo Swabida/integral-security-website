@@ -1,7 +1,7 @@
 <!-- Spinner Start -->
 <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-    <div class="spinner-border text-prima ry" style="width: 3rem; height: 3rem;" role="status">
-        <span class="sr-only">Loading...</span>
+    <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+        <span class="visually-hidden">Loading...</span>
     </div>
 </div>
 <!-- Spinner End -->
@@ -37,15 +37,15 @@
         <a href="$BaseHref" class="navbar-brand p-0">
           <img src="$resourceURL('app/images/logo_transparent.png')" alt="Intergral Security" style="max-height: 80px;">
         </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
-            <span class="fa fa-bars"></span>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="fa fa-bars" aria-hidden="true"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarCollapse">
             <div class="navbar-nav ms-auto py-0">
                 <% loop $Menu(1) %>
                     <% if $Children %>
                         <div class="nav-item dropdown">
-                            <a href="$Link" class="nav-link dropdown-toggle<% if $isSection %> active<% end_if %>" data-bs-toggle="dropdown">$MenuTitle</a>
+                            <a href="$Link" class="nav-link dropdown-toggle<% if $isSection %> active<% end_if %>" data-bs-toggle="dropdown" aria-expanded="false">$MenuTitle</a>
                             <div class="dropdown-menu m-0">
                                 <a href="$Link" class="dropdown-item">All $MenuTitle</a>
                                 <% loop $Children %>

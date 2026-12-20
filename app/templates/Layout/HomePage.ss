@@ -45,7 +45,7 @@
                         <div class="hero-text-wrap">
                             <p class="hero-eyebrow">$Hero2Subtitle</p>
                             <div class="hero-accent-line"></div>
-                            <h1 class="hero-title">$Hero2Title</h1>
+                            <h2 class="hero-title">$Hero2Title</h2>
                         </div>
                     </div>
                 </div>
@@ -69,7 +69,7 @@
                         <h4 class="sub-title px-3 mb-0">$AboutSubtitle</h4>
                     </div>
                 </div>
-                <h1 class="display-7 mb-4 text-center">$AboutHeading</h1>
+                <h2 class="display-7 mb-4 text-center">$AboutHeading</h2>
                 <p class="mb-4">$AboutParagraph1</p>
                 <p class="mb-4">$AboutParagraph2</p>
                 <p class="mb-4">$AboutParagraph3</p>

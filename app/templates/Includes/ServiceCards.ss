@@ -6,7 +6,7 @@
             <div class="sub-style">
                 <h4 class="sub-title px-3 mb-0">$ServicesSubtitle</h4>
             </div>
-            <h1 class="$HeadingClass mb-4">$ServicesHeading</h1>
+            <h2 class="$HeadingClass mb-4">$ServicesHeading</h2>
         </div>
 
         <div class="row g-4 justify-content-center">

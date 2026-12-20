@@ -30,8 +30,6 @@ namespace {
 
             Requirements::combine_files('common.min.js', [
                 $js . 'wow.min.js',
-                $js . 'easing.min.js',
-                $js . 'waypoints.min.js',
                 $js . 'owl.carousel.min.js',
                 $js . 'main.js',
             ]);
