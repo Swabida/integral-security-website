@@ -1,7 +1,6 @@
 /* Header: main navigation bar, including the sticky state added on scroll. */
 
 .navbar-light .navbar-nav .nav-link {
-    font-family: 'GT', sans-serif;
     position: relative;
     margin-right: 25px;
     padding: 35px 0;

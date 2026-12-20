@@ -2,7 +2,11 @@
 
 :root {
     --bs-primary: #f16a1c;
-    --bs-primary-rgb: 239,162,134;
+}
+
+/* Bootstrap's build has its own primary colour compiled in; use ours. */
+.text-primary {
+    color: var(--bs-primary) !important;
 }
 
 html,
@@ -40,14 +44,6 @@ body {
 }
 
 /* Buttons */
-.btn-primary {
-    --bs-btn-bg: #f16a1c;
-    --bs-btn-border-color: #f16a1c;
-    --bs-btn-hover-bg: #cd5a17;
-    --bs-btn-hover-border-color: #cd5a17;
-    --bs-btn-active-bg: #cd5a17;
-}
-
 .btn {
     font-weight: 600;
     transition: .5s;
