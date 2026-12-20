@@ -22,4 +22,4 @@
 </div>
 <!-- About End -->
 
-<% include Team Label="THE TEAM", Background="#f5f3f0" %>
+<% include Team Label="THE TEAM" %>

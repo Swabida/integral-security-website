@@ -21,12 +21,20 @@ namespace {
             $css = 'app/css/';
             $js = 'app/javascript/';
 
-            Requirements::combine_files('common.min.css', [
-                $css . 'bootstrap.min.css',
-                $css . 'animate.min.css',
-                $css . 'owl.carousel.min.css',
-                $css . 'style.css',
-            ]);
+            // Third-party CSS first, then the site's modules in cascade order
+            // (one file per section; later files may build on earlier ones).
+            $modules = [
+                'base', 'header', 'hero', 'page-header', 'services', 'service-detail',
+                'about', 'team', 'testimonials', 'contact', 'footer',
+            ];
+            Requirements::combine_files('common.min.css', array_merge(
+                [
+                    $css . 'vendor/bootstrap.min.css',
+                    $css . 'vendor/animate.min.css',
+                    $css . 'vendor/owl.carousel.min.css',
+                ],
+                array_map(fn ($module) => $css . 'site/' . $module . '.css', $modules)
+            ));
 
             Requirements::combine_files('common.min.js', [
                 $js . 'wow.min.js',

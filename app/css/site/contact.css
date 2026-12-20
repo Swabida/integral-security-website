@@ -1,0 +1,252 @@
+/* Contact page: details card, contact form and map. */
+
+.contact {
+    background: linear-gradient(135deg, #f8fbff 0%, #eaf2fd 50%, #e6effc 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Soft blue decorative orbs */
+.contact::before {
+    content: "";
+    position: absolute;
+    top: -200px;
+    right: -200px;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(9, 69, 167, 0.12) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.contact::after {
+    content: "";
+    position: absolute;
+    bottom: -200px;
+    left: -200px;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(9, 69, 167, 0.08) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.contact .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Top labels */
+.contact-top-label {
+    color: #0945a7;
+    font-size: 1.5rem;
+    font-weight: 500;
+    font-family: 'Playfair Display', serif;
+    margin: 0;
+    letter-spacing: 0.3px;
+}
+
+/* === EQUAL HEIGHT FIX === */
+.contact .row.align-items-stretch {
+    align-items: stretch !important;
+}
+
+.contact .row.align-items-stretch > [class*="col-"] {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.contact-glass-card {
+    background: #ffffff;
+    border: 1px solid #dce7f7;
+    border-radius: 20px;
+    padding: 2.5rem;
+    box-shadow: 0 8px 32px rgba(9, 69, 167, 0.08);
+    color: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    flex: 1 1 auto;
+    min-height: 100%;
+}
+
+/* Left card content */
+.contact-info-heading {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #0945a7;
+    letter-spacing: -0.5px;
+}
+
+.contact-info-desc {
+    color: #4b5563;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.contact-detail {
+    display: flex !important;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+}
+
+.contact-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: #e8f0fc;
+    color: #0945a7;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+}
+
+.contact-text {
+    color: #374151;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    word-break: break-word;
+    flex: 1;
+}
+
+.contact-form {
+    width: 100%;
+    display: block !important;
+    visibility: visible !important;
+}
+
+.contact-form label {
+    display: none;
+}
+
+.contact-form .glass-input {
+    background: #f4f8fe !important;
+    border: 1px solid #d0dff5 !important;
+    border-radius: 12px !important;
+    color: #1a1a1a !important;
+    padding: 14px 18px !important;
+    font-size: 0.95rem;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.contact-form .glass-input::placeholder {
+    color: #8fa3bf;
+}
+
+.contact-form .glass-input:focus {
+    background: #ffffff !important;
+    border-color: #0945a7 !important;
+    box-shadow: 0 0 0 3px rgba(9, 69, 167, 0.12) !important;
+    outline: none !important;
+}
+
+.contact-form textarea.glass-input {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.contact-form .btn-gradient {
+    background: linear-gradient(90deg, #0945a7 0%, #2c6fd6 100%) !important;
+    border: none !important;
+    color: #ffffff !important;
+    border-radius: 50px !important;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    padding: 14px 24px !important;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.contact-form .btn-gradient:hover {
+    background: linear-gradient(90deg, #063680 0%, #0945a7 100%) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(9, 69, 167, 0.3);
+}
+
+/* Map */
+.contact-map-wrap {
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #dce7f7;
+    box-shadow: 0 8px 32px rgba(9, 69, 167, 0.08);
+    background: #ffffff;
+}
+
+@media (max-width: 1200px) {
+    .contact-glass-card {
+        padding: 2rem;
+    }
+
+    .contact-info-heading {
+        font-size: 1.9rem;
+    }
+}
+
+@media (max-width: 992px) {
+    .contact-top-label {
+        font-size: 1.3rem;
+    }
+
+    .contact-glass-card {
+        padding: 1.75rem;
+        min-height: auto !important;
+    }
+
+    .contact-info-heading {
+        font-size: 1.7rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-top-label {
+        display: none;
+    }
+
+    .contact-glass-card {
+        padding: 1.5rem;
+    }
+
+    .contact-info-heading {
+        font-size: 1.5rem;
+    }
+
+    .contact-info-desc {
+        font-size: 0.95rem;
+    }
+
+    .contact-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 0.9rem;
+    }
+
+    .contact-text {
+        font-size: 0.9rem;
+    }
+
+    .contact-map-wrap iframe {
+        height: 320px !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .contact-glass-card {
+        padding: 1.25rem;
+    }
+
+    .contact-form .glass-input {
+        padding: 12px 14px !important;
+        font-size: 0.9rem;
+    }
+
+    .contact-form .btn-gradient {
+        padding: 12px 20px !important;
+        font-size: 0.95rem;
+    }
+
+    .contact-map-wrap iframe {
+        height: 260px !important;
+    }
+}

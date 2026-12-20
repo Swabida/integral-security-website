@@ -1,0 +1,131 @@
+/* Service cards (Home and Services pages). */
+
+.service .service-item {
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    background: #ffffff;
+    border: 1px solid #e2e6f0;
+    border-radius: 12px;
+    box-shadow: 0 6px 24px rgba(9, 69, 167, 0.06);
+    transition: 0.4s ease;
+}
+
+.service .service-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 36px rgba(9, 69, 167, 0.12);
+    border-color: #c2c8eb;
+}
+
+/* Icon area; a tinted layer slides down over it on hover */
+.service .service-item .service-icon {
+    position: relative;
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    transition: 0.4s ease;
+    overflow: hidden;
+}
+
+.service .service-item .service-icon svg {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    fill: #0945a7;
+    stroke: #0945a7;
+    transition: transform 0.4s ease, fill 0.4s ease, stroke 0.4s ease;
+    z-index: 6;
+    position: relative;
+}
+
+.service .service-item .service-icon::before {
+    width: 100%;
+    height: 0;
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    background: linear-gradient(135deg, #e8ecf8 0%, #d6dcf5 100%);
+    transition: height 0.4s ease;
+    z-index: 5;
+    pointer-events: none;
+}
+
+.service .service-item:hover .service-icon::before {
+    height: 100%;
+}
+
+.service .service-item:hover .service-icon svg {
+    transform: scale(1.12);
+}
+
+/* Text area; a bottom bar grows to fill it on hover */
+.service .service-item .service-content {
+    position: relative;
+    z-index: 2;
+    background: #c8d9fe;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    transition: 0.4s ease;
+}
+
+.service .service-item .service-content::before {
+    width: 100%;
+    height: 5px;
+    position: absolute;
+    content: "";
+    bottom: 0;
+    left: 0;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    background: #0945a7;
+    transition: 0.4s ease;
+    z-index: 5;
+    pointer-events: none;
+}
+
+.service .service-item:hover .service-content::before {
+    background: linear-gradient(135deg, #e8ecf8 0%, #d6dcf5 100%);
+    height: 100%;
+}
+
+.service .service-item .service-content-inner {
+    transition: 0.4s ease;
+    position: relative;
+    z-index: 10;
+}
+
+.service .service-item:hover .service-content-inner {
+    color: #1a1a1a !important;
+    z-index: 9;
+}
+
+.service .service-item .service-content-inner h5 {
+    color: #0945a7;
+    transition: 0.4s ease;
+}
+
+.service .service-item .service-content-inner p {
+    color: #4b5563;
+    transition: 0.4s ease;
+}
+
+.service .service-item .btn-primary {
+    background: #0945a7;
+    border-color: #0945a7;
+    color: #ffffff;
+    transition: 0.4s ease;
+}
+
+.service .service-item .btn-primary:hover {
+    background: #0b56c9 !important;
+    border-color: #0b56c9 !important;
+    color: #f17807 !important;
+    box-shadow: 0 6px 18px rgba(9, 69, 167, 0.3);
+}

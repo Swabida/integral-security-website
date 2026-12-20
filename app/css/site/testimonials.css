@@ -1,0 +1,185 @@
+/* Testimonials carousel (Home and Services pages). */
+
+.testimonial {
+    background: #e9ecef;
+    padding-top: 4rem !important;
+    padding-bottom: 4rem !important;
+}
+
+/* Carousel. !important on the Owl parts overrides the inline widths and
+   transforms Owl sets from JavaScript. */
+.testimonial-carousel {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0;
+    overflow: hidden;
+}
+
+.testimonial-carousel .owl-stage-outer {
+    width: 100% !important;
+    padding: 0 !important;
+}
+
+.testimonial-carousel .owl-stage {
+    display: flex !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    transform: none !important;
+}
+
+.testimonial-carousel .owl-item {
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+    flex-shrink: 0 !important;
+    float: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    left: 0 !important;
+    transform: none !important;
+}
+
+.testimonial-carousel .testimonial-item {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 15px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+/* Card */
+.testimonial-card {
+    width: 100%;
+    max-width: 820px;
+    margin: 0 auto;
+    padding: clamp(1rem, 2.5vw, 2.5rem);
+    box-sizing: border-box;
+    background: #f4f4f2;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.testimonial-stars i {
+    color: #d96b38;
+    font-size: 1rem;
+    margin-right: 4px;
+}
+
+.testimonial-avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.testimonial-avatar-placeholder {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+.testimonial-quote {
+    font-size: 1.35rem;
+    line-height: 1.5;
+    font-weight: 500;
+    color: #1a1a1a;
+    margin-bottom: 1rem;
+}
+
+.testimonial-company {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #1a1a1a;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.5px;
+}
+
+.testimonial-divider {
+    border: 0;
+    border-top: 1px dashed #c5c5c5;
+    opacity: 1;
+    margin: 1.5rem 0;
+}
+
+.testimonial-name {
+    font-weight: 700;
+    color: #1a1a1a;
+    font-size: 1rem;
+}
+
+.testimonial-role {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+/* Arrows */
+.testimonial .testimonial-carousel .owl-nav .owl-prev,
+.testimonial .testimonial-carousel .owl-nav .owl-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #fff;
+    color: #1a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    z-index: 10;
+}
+
+.testimonial .testimonial-carousel .owl-nav .owl-prev { left: -10px; }
+.testimonial .testimonial-carousel .owl-nav .owl-next { right: -10px; }
+
+.testimonial .testimonial-carousel .owl-nav .owl-prev:hover,
+.testimonial .testimonial-carousel .owl-nav .owl-next:hover {
+    background: var(--bs-primary);
+    color: #fff;
+}
+
+/* Dots */
+.testimonial-carousel .owl-dots {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px !important;
+}
+
+.testimonial-carousel .owl-dots .owl-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin: 0 5px;
+    border: 0;
+    background: #ccc;
+}
+
+.testimonial-carousel .owl-dots .owl-dot.active {
+    background: var(--bs-primary);
+    transform: scale(1.2);
+}
+
+@media (max-width: 992px) {
+    .testimonial .testimonial-carousel .owl-nav {
+        display: none !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .testimonial-quote {
+        font-size: 1.1rem;
+    }
+}

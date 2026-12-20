@@ -81,6 +81,6 @@
 </div>
 <!-- About End -->
 
-<% include Team Label="OUR TEAM", Background="#d9d5d0" %>
+<% include Team Label="OUR TEAM" %>
 
 <% include Testimonials %>

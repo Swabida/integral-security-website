@@ -1,0 +1,39 @@
+/* Footer and copyright bar. */
+
+.footer {
+    background: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9));
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* Pull the footer logo up a little */
+.footer .navbar-brand {
+    margin-top: -10px !important;
+    margin-bottom: 0.5rem !important;
+}
+
+.footer .footer-item a {
+    line-height: 35px;
+    color: var(--bs-body);
+    transition: 0.5s;
+}
+
+.footer .footer-item a:hover {
+    letter-spacing: 2px;
+    color: var(--bs-primary);
+}
+/* Social buttons */
+.btn-orange {
+    background-color: #f16a1c !important;
+    border-color: #f16a1c !important;
+}
+
+.btn-orange:hover {
+    background-color: #faf8f7 !important;
+    border-color: #d15610 !important;
+}
+
+/* Copyright bar */
+.copyright {
+    background: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9));
+}

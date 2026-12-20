@@ -1,0 +1,148 @@
+/* Base: brand colour overrides, loading spinner, back-to-top, buttons, section titles. */
+
+:root {
+    --bs-primary: #f16a1c;
+    --bs-primary-rgb: 239,162,134;
+}
+
+html,
+body {
+    overflow-x: hidden !important;
+    max-width: 100vw !important;
+}
+
+/* Spinner */
+#spinner {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .5s ease-out, visibility 0s linear .5s;
+    z-index: 99999;
+}
+
+#spinner.show {
+    transition: opacity .5s ease-out, visibility 0s linear 0s;
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Back to top */
+.back-to-top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    display: flex;
+    width: 45px;
+    height: 45px;
+    align-items: center;
+    justify-content: center;
+    transition: 0.5s;
+    z-index: 99;
+}
+
+/* Buttons */
+.btn-primary {
+    --bs-btn-bg: #f16a1c;
+    --bs-btn-border-color: #f16a1c;
+    --bs-btn-hover-bg: #cd5a17;
+    --bs-btn-hover-border-color: #cd5a17;
+    --bs-btn-active-bg: #cd5a17;
+}
+
+.btn {
+    font-weight: 600;
+    transition: .5s;
+}
+
+.btn-square,
+.btn-lg-square {
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: normal;
+    border-radius: 50%;
+}
+
+.btn-square {
+    width: 32px;
+    height: 32px;
+}
+
+.btn-lg-square {
+    width: 56px;
+    height: 56px;
+}
+
+.btn.btn-primary {
+    background-color: rgb(238, 224, 207);
+    border-color: rgb(215, 125, 14);
+    box-shadow: inset 0 0 0 0 var(--bs-primary);
+}
+
+.btn.btn-primary:hover {
+    box-shadow: inset 300px 0 0 0 var(--bs-light) !important;
+    color: var(--bs-primary) !important;
+}
+
+.btn.btn-light {
+    box-shadow: inset 0 0 0 0 var(--bs-primary);
+}
+
+.btn.btn-light:hover {
+    box-shadow: inset 300px 0 0 0 var(--bs-primary);
+    color: var(--bs-light) !important;
+}
+
+/* Section titles: small uppercase label with decorative lines either side */
+.section-title {
+    max-width: 900px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.section-title .sub-style,
+.sub-title {
+    position: relative;
+    display: inline-block;
+    text-transform: uppercase;
+    color: var(--bs-primary);
+}
+
+.section-title .sub-style::before,
+.section-title .sub-style::after,
+.sub-title::before,
+.sub-title::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 1px solid var(--bs-primary) !important;
+}
+
+.section-title .sub-style::before {
+    width: 100px;
+    left: 0;
+    margin-top: 8px;
+    margin-left: -100px;
+}
+
+.section-title .sub-style::after {
+    width: 50px;
+    left: 0;
+    margin-bottom: 5px;
+    margin-left: -50px;
+}
+
+.sub-title::before {
+    width: 100px;
+    right: 0;
+    margin-top: 8px;
+    margin-right: -100px;
+}
+
+.sub-title::after {
+    width: 50px;
+    right: 0;
+    margin-bottom: 8px;
+    margin-right: -50px;
+}

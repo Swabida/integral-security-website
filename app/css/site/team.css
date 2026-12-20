@@ -1,0 +1,162 @@
+/* Team section and team member bio popup (Home and About Us pages). */
+
+.team {
+    background: #f6f6f0 !important;
+}
+
+.team .section-title .sub-title {
+    color: #1a1a1a;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+.team .section-title h2 {
+    color: #1a1a1a;
+    font-weight: 400;
+}
+
+/* Profile card wrapper (no box, just centered column) */
+.team-profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+/* Photo zooms on hover; the card itself stays put. */
+.team-profile:hover {
+    transform: none;
+}
+
+/* Circular photo */
+.team-photo-wrap {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #e0e0e0;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.team-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.team-profile:hover .team-photo {
+    transform: scale(1.06);
+}
+
+.team-photo-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+    color: #aaa;
+}
+
+/* Role text — small, uppercase, spaced */
+.team-role-text {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #6c757d;
+}
+
+/* Name — medium size, clean */
+.team-name-text {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #1a1a1a;
+    font-family: 'Open Sans', sans-serif;
+}
+
+/* Read About button */
+.team-read-btn {
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    border-color: #1a1a1a;
+    color: #101215;
+}
+
+.team-read-btn:hover {
+    background: #1a1a1a;
+    border-color: #1a1a1a;
+    color: #ffffff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .team-photo-wrap {
+        width: 160px;
+        height: 160px;
+    }
+    .team-name-text {
+        font-size: 1.05rem;
+    }
+}
+
+/* Solid white modal background */
+.modal-content {
+    background-color: #ffffff !important;
+    border: none !important;
+    border-radius: 16px !important;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3) !important;
+    opacity: 1 !important;
+}
+
+/* Modal body — solid white, readable */
+.modal-body {
+    background-color: #ffffff !important;
+    color: #1a1a1a !important;
+    padding: 2rem 2.5rem 2.5rem !important;
+}
+
+/* Make sure text inside modal is dark */
+.modal-body h3,
+.modal-body p {
+    color: #1a1a1a !important;
+}
+
+/* Role text — muted grey */
+.modal-body .text-uppercase {
+    color: #6c757d !important;
+}
+
+/* Dark dimmed backdrop behind modal, above the page content */
+.modal-backdrop {
+    background-color: #000000 !important;
+    opacity: 0.6 !important;
+    z-index: 9998 !important;
+}
+
+/* Modal header — remove border, keep close button visible */
+.modal-header {
+    background-color: #ffffff !important;
+    border-bottom: none !important;
+    padding: 1rem 1.5rem 0 !important;
+}
+
+/* Close button — dark and visible */
+.modal-header .btn-close {
+    opacity: 0.7 !important;
+    background-color: transparent !important;
+}
+
+.modal-header .btn-close:hover {
+    opacity: 1 !important;
+}
+
+/* Ensure modal sits above the page content */
+.modal {
+    z-index: 9999 !important;
+}

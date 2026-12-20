@@ -1,6 +1,6 @@
 <% if $SiteTeamMembers %>
 <!-- Team Start -->
-<div class="container-fluid team py-5" style="background: $Background;">
+<div class="container-fluid team py-5">
     <div class="container py-5">
         <div class="section-title text-center mb-5">
             <div class="sub-style d-inline-block">

@@ -1,0 +1,136 @@
+/* About section and Our Values cards (Home and About Us pages). */
+
+.about {
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.about .display-7 {
+    color: #353232;
+    font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+    font-weight: 500;
+    line-height: 1.35;
+    letter-spacing: -0.05em;
+    margin-bottom: 1.75rem;
+}
+
+/* === OUR VALUES CARDS === */
+
+.value-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 2rem 1.75rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    border: 1px solid rgba(241, 106, 28, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    min-height:280px;
+}
+
+.value-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 40px rgba(241, 106, 28, 0.15);
+    border-color: rgba(241, 106, 28, 0.25);
+}
+/* Make grid columns wider */
+.about .col-md-6.col-lg-4 {
+    flex: 0 0 auto;
+    width: 33.333%;
+}
+
+@media (max-width: 992px) {
+    .about .col-md-6.col-lg-4 {
+        width: 50%;
+    }
+}
+
+@media (max-width: 576px) {
+    .about .col-md-6.col-lg-4 {
+        width: 100%;
+    }
+}
+
+/* Icon — top-left, brand orange */
+.value-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f16a1c;
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.value-icon svg {
+    width: 42px;
+    height: 42px;
+    stroke: #f16a1c;
+    fill: none;
+    stroke-width: 1.8;
+}
+
+.value-icon svg path {
+    fill: #f16a1c !important;
+}
+
+.value-icon i {
+    color: #f16a1c;
+}
+
+.value-number {
+    font-size: 1.75rem;
+    font-weight: 400;
+    color: #c5c5c5;
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1;
+    letter-spacing: -1px;
+}
+.value-number::before {
+    content: "0";
+}
+
+/* Card title */
+.value-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.3;
+}
+
+/* Card description */
+.value-text {
+    color: #6c757d;
+    font-size: 1rem;
+    line-height: 1.65;
+    font-family: 'Open Sans', sans-serif;
+}
+
+/* Hover accent line at bottom */
+.value-card::after {
+    content: "";
+    display: block;
+    height: 3px;
+    width: 40px;
+    background: #f16a1c;
+    border-radius: 2px;
+    margin-top: 1.5rem;
+    opacity: 0;
+    transition: opacity 0.3s ease, width 0.3s ease;
+}
+
+.value-card:hover::after {
+    opacity: 1;
+    width: 60px;
+}
+
+/* Section heading for Our Values */
+.about .orange {
+    color: #f16a1c;
+}

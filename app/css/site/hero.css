@@ -1,0 +1,244 @@
+/* Home page hero carousel (Owl Carousel, one full-width slide at a time). */
+
+/* Owl's stage wrapper must clip slides (applies to every carousel). */
+.owl-stage-outer {
+    overflow: hidden !important;
+    position: relative !important;
+    display: block !important;
+}
+
+/* !important on the Owl parts below overrides the inline widths and
+   transforms Owl sets from JavaScript. */
+.header-carousel {
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100vw !important;
+    overflow: hidden !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.header-carousel .owl-stage-outer {
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.header-carousel .owl-stage {
+    display: flex !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    transition: transform 0.6s ease !important;
+}
+
+.header-carousel .owl-item {
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+    flex-shrink: 0 !important;
+    float: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Slide, as first painted before the carousel script runs */
+.header-carousel .header-carousel-item {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 90vh;
+    min-height: 600px;
+    max-height: 800px;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0a1428;
+    transition: 0.5s;
+}
+
+/* Slide once Owl has wrapped it (all widths) */
+.header-carousel .owl-item .header-carousel-item {
+    width: 100vw;
+    height: 85vh;
+    min-height: 500px;
+    max-height: none;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        rgba(10, 14, 26, 0.94) 0%,
+        rgba(10, 14, 26, 0.82) 45%,
+        rgba(10, 14, 26, 0.30) 100%
+    );
+    z-index: 1;
+}
+
+/* Text sits left-aligned and vertically centred over the overlay */
+.hero-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    z-index: 2;
+    padding-left: 6vw !important;
+    padding-right: 15px !important;
+    box-sizing: border-box !important;
+}
+
+.hero-text-wrap {
+    position: relative;
+    padding-left: 1rem;
+    border-left: 3px solid #f16a1c;
+    animation: heroFadeUp 1s ease-out both;
+}
+
+.hero-eyebrow {
+    color: #d1d5db;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+    margin-bottom: 1.25rem;
+    animation: heroFadeUp 1s ease-out 0.1s both;
+}
+
+/* Accent line that grows from left to right */
+.hero-accent-line {
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #f16a1c 0%, #ffd6b8 100%);
+    border-radius: 2px;
+    margin-bottom: 1.5rem;
+    animation: heroLineGrow 1.2s ease-out 0.4s forwards;
+}
+
+.hero-title {
+    color: #ffffff;
+    font-family: 'Open Sans', sans-serif;
+    font-size: clamp(2.6rem, 5.2vw, 4.3rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 0;
+    max-width: 720px;
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
+    animation: heroFadeUp 1s ease-out 0.25s both;
+}
+
+/* Replay the animations whenever a slide becomes active */
+.header-carousel .owl-item.active .hero-text-wrap,
+.header-carousel .owl-item.active .hero-eyebrow {
+    animation: heroFadeUp 1s ease-out both;
+}
+
+.header-carousel .owl-item.active .hero-title {
+    animation: heroFadeUp 0.9s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+.header-carousel .owl-item.active .hero-accent-line {
+    animation: heroLineGrow 1.2s ease-out 0.4s forwards;
+}
+
+@keyframes heroFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heroLineGrow {
+    from {
+        width: 0;
+    }
+    to {
+        width: 80px;
+    }
+}
+
+/* Arrows. !important beats Owl's own button reset. */
+.header-carousel .owl-nav .owl-prev,
+.header-carousel .owl-nav .owl-next {
+    position: absolute !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: 55px !important;
+    height: 55px !important;
+    border-radius: 50% !important;
+    background: #f16a1c !important;
+    color: #ffffff !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 22px !important;
+    z-index: 5 !important;
+    box-shadow: 0 6px 20px rgba(241, 106, 28, 0.4) !important;
+    transition: 0.3s ease !important;
+    cursor: pointer !important;
+}
+
+.header-carousel .owl-nav .owl-prev { left: 25px !important; }
+.header-carousel .owl-nav .owl-next { right: 25px !important; }
+
+.header-carousel .owl-nav .owl-prev:hover,
+.header-carousel .owl-nav .owl-next:hover {
+    background: #ffffff !important;
+    color: #f16a1c !important;
+    box-shadow: inset 150px 0 0 0 var(--bs-light) !important;
+    transform: translateY(-50%) scale(1.1) !important;
+}
+
+.header-carousel .owl-dots {
+    display: none !important;
+}
+
+@media (max-width: 992px) {
+    .header-carousel .owl-nav .owl-prev,
+    .header-carousel .owl-nav .owl-next {
+        width: 42px !important;
+        height: 42px !important;
+        font-size: 16px !important;
+    }
+
+    .header-carousel .owl-nav .owl-prev { left: 10px !important; }
+    .header-carousel .owl-nav .owl-next { right: 10px !important; }
+}
+
+@media (max-width: 768px) {
+    .header-carousel .header-carousel-item {
+        height: 80vh;
+        min-height: 500px;
+    }
+
+    .hero-title {
+        font-size: 2.2rem;
+    }
+
+    .hero-eyebrow {
+        font-size: 0.85rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .hero-content {
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+
+    .header-carousel .owl-nav {
+        display: none !important;
+    }
+}
