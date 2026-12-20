@@ -1,6 +1,6 @@
 <% if $SiteTeamMembers %>
 <!-- Team Start -->
-<div class="container-fluid team py-5">
+<div class="container-fluid team<% if $Variant %> team-$Variant<% end_if %> py-5">
     <div class="container py-5">
         <div class="section-title text-center mb-5">
             <div class="sub-style d-inline-block">

@@ -1,7 +1,12 @@
 /* Team section and team member bio popup (Home and About Us pages). */
 
 .team {
-    background: #f6f6f0 !important;
+    background: #f5f3f0;
+}
+
+/* Darker band, used on the Home page. */
+.team-dark {
+    background: #d9d5d0;
 }
 
 .team .section-title .sub-title {
