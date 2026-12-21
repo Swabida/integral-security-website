@@ -49,14 +49,23 @@
 
     // Testimonial carousel
     $('.testimonial-carousel').owlCarousel({
-        autoplay: true,
-        items: 1,
-        smartSpeed: 1500,
-        dots: true,
-        loop: true,
-        margin: 25,
-        nav: true,
-        navText: navArrows
+      items: 1,
+      loop: true,
+      nav: true,
+      dots: true,
+      autoWidth: false,
+      stagePadding: 0,
+      margin: 0,
+      responsive: {
+          0:   { items: 1 },
+          576: { items: 1 },
+          768: { items: 1 },
+          992: { items: 1 },
+          1200: { items: 1 }
+        },
+        onResized: function () {
+          this.refresh();
+        }
     });
 
 })(jQuery);

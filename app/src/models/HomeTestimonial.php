@@ -1,7 +1,5 @@
 <?php
 
-use SilverStripe\AssetAdmin\Forms\UploadField;
-use SilverStripe\Assets\Image;
 use SilverStripe\Forms\DropdownField;
 use SilverStripe\Forms\FieldList;
 use SilverStripe\Forms\NumericField;
@@ -30,10 +28,7 @@ class HomeTestimonial extends DataObject
 
     private static $has_one = [
         'HomePage' => HomePage::class,
-        'Photo'    => Image::class,
     ];
-
-    private static $owns = ['Photo'];
 
     private static $default_sort = 'SortOrder ASC';
 
@@ -47,8 +42,6 @@ class HomeTestimonial extends DataObject
     public function getCMSFields(): FieldList
     {
         return FieldList::create(
-            UploadField::create('Photo', 'Profile Photo')
-                ->setFolderName('Testimonials'),
             TextareaField::create('Quote', 'Quote')->setRows(4),
             TextField::create('ClientName', 'Client Name'),
             TextField::create('Role', 'Client Role'),

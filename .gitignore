@@ -5,7 +5,11 @@
 /vendor/
 /_resources/
 /public/_resources/
+<<<<<<< HEAD
 
 # Logs
 *.log
 
+=======
+silverstripe.log
+>>>>>>> 13f28f15f167018a922e9704117a1cabf3ab687e

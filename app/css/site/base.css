@@ -91,7 +91,7 @@ body {
 
 /* Section titles: small uppercase label with decorative lines either side */
 .section-title {
-    max-width: 900px;
+    max-width: 800px;
     text-align: center;
     margin: 0 auto;
 }
@@ -104,41 +104,7 @@ body {
     color: var(--bs-primary);
 }
 
-.section-title .sub-style::before,
-.section-title .sub-style::after,
-.sub-title::before,
-.sub-title::after {
-    content: "";
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    border: 1px solid var(--bs-primary) !important;
-}
 
-.section-title .sub-style::before {
-    width: 100px;
-    left: 0;
-    margin-top: 8px;
-    margin-left: -100px;
-}
 
-.section-title .sub-style::after {
-    width: 50px;
-    left: 0;
-    margin-bottom: 5px;
-    margin-left: -50px;
-}
 
-.sub-title::before {
-    width: 100px;
-    right: 0;
-    margin-top: 8px;
-    margin-right: -100px;
-}
 
-.sub-title::after {
-    width: 50px;
-    right: 0;
-    margin-bottom: 8px;
-    margin-right: -50px;
-}

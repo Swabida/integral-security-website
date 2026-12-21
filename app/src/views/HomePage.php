@@ -26,6 +26,8 @@ class HomePage extends Page
         'AboutParagraph2'  => 'Text',
         'AboutParagraph3'  => 'Text',
         'ValuesHeading'    => 'Varchar(100)',
+        'TestimonialTitle'=> 'Varchar(255)',
+        'TestimonialSubTitle'=> 'Varchar(255)',
     ];
 
     private static $has_one = [
@@ -52,7 +54,9 @@ class HomePage extends Page
         'ServicesSubtitle' => 'What We Do',
         'ServicesHeading'  => 'Our Services',
         'AboutSubtitle'    => 'Who We Are',
-        'ValuesHeading'    => 'Our Values',
+        'ValuesHeading'      => 'Our Values',
+        'TestimonialTitle'   => 'Testimonial',
+        'TestimonialSubTitle'=> 'What Our Clients Say',
     ];
 
     public function getCMSFields(): FieldList
@@ -84,6 +88,12 @@ class HomePage extends Page
             TextareaField::create('AboutParagraph3', 'Paragraph 3')->setRows(3),
             TextField::create('ValuesHeading', 'Values Heading'),
             LiteralField::create('ValuesNote', '<p class="alert alert-info">Values and team members are edited on the About Us page.</p>'),
+        ]);
+        $fields->addFieldsToTab('Root.Testimonials', [
+            TextField::create('TestimonialTitle', 'Testimonial Heading')
+                ->setDescription('e.g. "Testimonials"'),
+            TextField::create('TestimonialSubTitle', 'Testimonial Sub Title')
+                ->setDescription('e.g. "What Our Clients Say"'),
         ]);
 
         $fields->addFieldToTab('Root.Testimonials', GridField::create(
